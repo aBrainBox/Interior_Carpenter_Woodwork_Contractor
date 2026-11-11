@@ -841,6 +841,7 @@
     text-align: center !important;
     display: -webkit-box !important;
     -webkit-line-clamp: 2 !important;
+    line-clamp: 2 !important;
     -webkit-box-orient: vertical !important;
     overflow: hidden !important;
   }
@@ -906,6 +907,7 @@
     text-align: center !important;
     display: -webkit-box;
     -webkit-line-clamp: 2;
+    line-clamp: 2;
     -webkit-box-orient: vertical;
     overflow: hidden;
   }
@@ -1109,8 +1111,8 @@
     width: 38px !important;
     height: 38px !important;
     border-radius: var(--radius-sm) !important;
-    background-color: rgba(164, 126, 79, 0.15) !important;
-    color: var(--color-walnut) !important;
+    background-color: rgba(164, 126, 79, 0.15);
+    color: var(--color-walnut);
     display: inline-flex !important;
     align-items: center !important;
     justify-content: center !important;

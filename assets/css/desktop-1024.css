@@ -130,7 +130,6 @@
     .service-tag,
     .package-badge,
     .status-badge,
-    .service-option-tag,
     .filter-tab,
     .space-tab,
     .space-subitem,
@@ -688,6 +687,68 @@
   .service-deep-block.reverse .service-deep-visuals {
     grid-column: 7 / 13;
     grid-row: 1;
+  }
+
+  /* ------------------------------------------------------------------
+     SERVICE DEEP OPTIONS CARDS (Orderly Grid in 1024px & Desktop Views)
+     ------------------------------------------------------------------ */
+  .service-options-pills {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 0.75rem 0.85rem !important;
+    width: 100% !important;
+    margin-block: var(--space-4) !important;
+    margin-inline: 0 !important;
+  }
+
+  @media (max-width: 1199.98px) {
+    .service-options-pills {
+      max-width: 560px !important;
+      margin-inline: auto !important;
+    }
+  }
+
+  .service-option-tag {
+    display: flex !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: 48px !important;
+    padding: 0.75rem 1rem !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    text-align: start !important;
+    gap: 0.6rem !important;
+    box-sizing: border-box !important;
+    margin: 0 !important;
+    border-radius: var(--radius-sm) !important;
+    border: 1px solid var(--border-subtle) !important;
+    border-inline-start: 3px solid var(--color-bronze) !important;
+    background-color: var(--bg-elevated) !important;
+    font-weight: 600 !important;
+    font-size: 0.9rem !important;
+    color: var(--text-primary) !important;
+    box-shadow: var(--shadow-sm) !important;
+    transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast) !important;
+  }
+
+  .service-option-tag:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: var(--shadow-md) !important;
+    border-color: var(--color-bronze) !important;
+  }
+
+  .service-option-tag [data-icon],
+  .service-option-tag svg {
+    color: var(--color-bronze) !important;
+    width: 18px !important;
+    height: 18px !important;
+    flex-shrink: 0 !important;
+  }
+
+  .service-options-pills .service-option-tag:last-child:nth-child(odd) {
+    grid-column: 1 / -1 !important;
+    justify-self: center !important;
+    width: calc(50% - 0.425rem) !important;
   }
 
   /* ------------------------------------------------------------------

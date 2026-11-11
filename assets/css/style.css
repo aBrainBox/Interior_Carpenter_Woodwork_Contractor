@@ -450,7 +450,7 @@
    background: linear-gradient(135deg, var(--color-bronze-light) 0%, var(--color-bronze) 100%);
    color: #1A0F09 !important;
    font-weight: 700;
-   border-radius: var(--radius-pill);
+   border-radius: var(--radius-sm);
    padding: 0.65rem 1.4rem;
    min-height: 44px;
    border: 1px solid rgba(255, 255, 255, 0.25);
@@ -4248,6 +4248,22 @@ select.form-control {
   cursor: pointer;
 }
 
+input[type="date"].form-control {
+  color-scheme: light;
+  cursor: pointer;
+}
+
+input[type="date"].form-control::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  opacity: 0.75;
+  filter: invert(0.35) sepia(0.8) saturate(2) hue-rotate(350deg);
+  transition: opacity var(--transition-fast), filter var(--transition-fast);
+}
+
+input[type="date"].form-control::-webkit-calendar-picker-indicator:hover {
+  opacity: 1;
+}
+
 textarea.form-control {
   min-height: 110px;
   resize: vertical;
@@ -4504,4 +4520,253 @@ textarea.form-control {
   font-size: 0.875rem;
   margin-block-end: 1rem;
   max-width: 40ch;
+}
+
+
+/* ==========================================================================
+   LIGHT THEME: SITE HEADER & SITE FOOTER
+   Explicit styling for Light Theme (active by default & via theme toggle)
+   ========================================================================== */
+html[data-theme="light"] .site-header,
+html:not([data-theme="dark"]) .site-header {
+   background-color: rgba(246, 239, 228, 0.94);
+   backdrop-filter: blur(12px);
+   -webkit-backdrop-filter: blur(12px);
+   border-block-end: 1px solid rgba(59, 36, 24, 0.14);
+}
+
+html[data-theme="light"] .site-header.scrolled,
+html[data-theme="light"] .site-header.header-solid,
+html:not([data-theme="dark"]) .site-header.scrolled,
+html:not([data-theme="dark"]) .site-header.header-solid {
+   background-color: #EDE2D0;
+   border-block-end-color: rgba(164, 126, 79, 0.35);
+   box-shadow: 0 8px 30px rgba(36, 30, 27, 0.10);
+}
+
+html[data-theme="light"] .site-header .brand-logo,
+html[data-theme="light"] .site-header .brand-name,
+html:not([data-theme="dark"]) .site-header .brand-logo,
+html:not([data-theme="dark"]) .site-header .brand-name {
+   color: var(--color-charcoal);
+}
+
+html[data-theme="light"] .site-header .brand-tagline,
+html:not([data-theme="dark"]) .site-header .brand-tagline {
+   color: var(--text-accent);
+}
+
+html[data-theme="light"] .site-header .brand-logo-mark,
+html:not([data-theme="dark"]) .site-header .brand-logo-mark {
+   border-color: var(--color-bronze);
+   background: rgba(164, 126, 79, 0.15);
+   color: var(--color-bronze);
+}
+
+html[data-theme="light"] .site-header .nav-link,
+html:not([data-theme="dark"]) .site-header .nav-link {
+   color: var(--color-charcoal);
+}
+
+html[data-theme="light"] .site-header .nav-link:hover,
+html[data-theme="light"] .site-header .nav-link.active,
+html:not([data-theme="dark"]) .site-header .nav-link:hover,
+html:not([data-theme="dark"]) .site-header .nav-link.active {
+   color: var(--color-bronze-dark);
+}
+
+html[data-theme="light"] .site-header .nav-link.active::after,
+html:not([data-theme="dark"]) .site-header .nav-link.active::after {
+   background-color: var(--color-bronze);
+}
+
+html[data-theme="light"] .site-header .icon-btn,
+html:not([data-theme="dark"]) .site-header .icon-btn {
+   border: 1px solid rgba(59, 36, 24, 0.18);
+   background-color: rgba(59, 36, 24, 0.05);
+   color: var(--color-walnut);
+}
+
+html[data-theme="light"] .site-header .icon-btn:hover,
+html:not([data-theme="dark"]) .site-header .icon-btn:hover {
+   background-color: rgba(164, 126, 79, 0.2);
+   border-color: var(--color-bronze);
+   color: var(--color-bronze-dark);
+}
+
+html[data-theme="light"] .site-header .dropdown-menu,
+html:not([data-theme="dark"]) .site-header .dropdown-menu {
+   background-color: #FFFFFF;
+   border: 1px solid rgba(59, 36, 24, 0.15);
+   box-shadow: var(--shadow-lg);
+}
+
+html[data-theme="light"] .site-header .dropdown-link,
+html:not([data-theme="dark"]) .site-header .dropdown-link {
+   color: var(--color-charcoal);
+}
+
+html[data-theme="light"] .site-header .dropdown-link:hover,
+html:not([data-theme="dark"]) .site-header .dropdown-link:hover {
+   background-color: rgba(164, 126, 79, 0.12);
+   color: var(--color-bronze-dark);
+}
+
+/* Light Mobile Drawer */
+html[data-theme="light"] .mobile-drawer,
+html:not([data-theme="dark"]) .mobile-drawer {
+   background-color: var(--bg-primary);
+   color: var(--text-primary);
+   border-block-start: 1px solid var(--border-bronze);
+   border-inline-start: 1px solid rgba(164, 126, 79, 0.25);
+   box-shadow: -10px 0 35px rgba(36, 30, 27, 0.2);
+}
+
+html[data-theme="light"] .mobile-drawer .mobile-nav-link,
+html:not([data-theme="dark"]) .mobile-drawer .mobile-nav-link {
+   color: var(--text-primary);
+   border-block-end-color: rgba(59, 36, 24, 0.08);
+}
+
+html[data-theme="light"] .mobile-drawer .mobile-submenu,
+html:not([data-theme="dark"]) .mobile-drawer .mobile-submenu {
+   background-color: rgba(59, 36, 24, 0.04);
+   border-inline-start: 2px solid var(--color-bronze);
+}
+
+html[data-theme="light"] .mobile-drawer .mobile-submenu a,
+html:not([data-theme="dark"]) .mobile-drawer .mobile-submenu a {
+   color: var(--text-secondary);
+}
+
+html[data-theme="light"] .mobile-drawer .mobile-drawer-utilities .icon-btn,
+html:not([data-theme="dark"]) .mobile-drawer .mobile-drawer-utilities .icon-btn {
+   border: 1px solid rgba(59, 36, 24, 0.18);
+   background-color: rgba(59, 36, 24, 0.05);
+   color: var(--color-walnut);
+}
+
+html[data-theme="light"] .mobile-drawer .mobile-drawer-footer,
+html:not([data-theme="dark"]) .mobile-drawer .mobile-drawer-footer {
+   border-block-start: 1px solid rgba(59, 36, 24, 0.12);
+}
+
+/* Light Site Footer */
+html[data-theme="light"] .site-footer,
+html:not([data-theme="dark"]) .site-footer {
+   background-color: var(--bg-Alt);
+   color: var(--text-secondary);
+   border-block-start: 2px solid var(--border-bronze);
+}
+
+html[data-theme="light"] .site-footer .brand-logo,
+html[data-theme="light"] .site-footer .brand-name,
+html:not([data-theme="dark"]) .site-footer .brand-logo,
+html:not([data-theme="dark"]) .site-footer .brand-name {
+   color: var(--color-walnut-deep);
+}
+
+html[data-theme="light"] .site-footer .brand-tagline,
+html:not([data-theme="dark"]) .site-footer .brand-tagline {
+   color: var(--text-accent);
+}
+
+html[data-theme="light"] .site-footer .brand-logo-mark,
+html:not([data-theme="dark"]) .site-footer .brand-logo-mark {
+   border-color: var(--color-bronze);
+   color: var(--color-bronze);
+   background: rgba(164, 126, 79, 0.15);
+}
+
+html[data-theme="light"] .site-footer .footer-col p,
+html:not([data-theme="dark"]) .site-footer .footer-col p {
+   color: var(--text-secondary);
+}
+
+html[data-theme="light"] .site-footer .footer-col h3,
+html:not([data-theme="dark"]) .site-footer .footer-col h3 {
+   color: var(--color-walnut-deep);
+}
+
+html[data-theme="light"] .site-footer .footer-col h3::after,
+html:not([data-theme="dark"]) .site-footer .footer-col h3::after {
+   background-color: var(--color-bronze);
+}
+
+html[data-theme="light"] .site-footer .footer-links a,
+html:not([data-theme="dark"]) .site-footer .footer-links a {
+   color: var(--text-secondary);
+}
+
+html[data-theme="light"] .site-footer .footer-links a:hover,
+html:not([data-theme="dark"]) .site-footer .footer-links a:hover {
+   color: var(--color-bronze-dark);
+}
+
+html[data-theme="light"] .site-footer .footer-contact-item [data-icon],
+html[data-theme="light"] .site-footer .footer-contact-item svg,
+html:not([data-theme="dark"]) .site-footer .footer-contact-item [data-icon],
+html:not([data-theme="dark"]) .site-footer .footer-contact-item svg {
+   color: var(--color-bronze);
+}
+
+html[data-theme="light"] .site-footer .footer-contact-item a,
+html[data-theme="light"] .site-footer .footer-contact-item span,
+html[data-theme="light"] .site-footer .footer-contact-item address,
+html:not([data-theme="dark"]) .site-footer .footer-contact-item a,
+html:not([data-theme="dark"]) .site-footer .footer-contact-item span,
+html:not([data-theme="dark"]) .site-footer .footer-contact-item address {
+   color: var(--text-secondary);
+}
+
+html[data-theme="light"] .site-footer .footer-contact-item a:hover,
+html:not([data-theme="dark"]) .site-footer .footer-contact-item a:hover {
+   color: var(--color-bronze-dark);
+}
+
+html[data-theme="light"] .site-footer .social-link,
+html:not([data-theme="dark"]) .site-footer .social-link {
+   background-color: rgba(59, 36, 24, 0.06);
+   border: 1px solid rgba(164, 126, 79, 0.35);
+   color: var(--color-walnut);
+}
+
+html[data-theme="light"] .site-footer .social-link:hover,
+html:not([data-theme="dark"]) .site-footer .social-link:hover {
+   background-color: var(--color-bronze);
+   color: #FFFFFF;
+}
+
+html[data-theme="light"] .site-footer .newsletter-mini-form input,
+html:not([data-theme="dark"]) .site-footer .newsletter-mini-form input {
+   border: 1px solid rgba(59, 36, 24, 0.2);
+   background-color: #FFFFFF;
+   color: var(--text-primary);
+}
+
+html[data-theme="light"] .site-footer .newsletter-mini-form input::placeholder,
+html:not([data-theme="dark"]) .site-footer .newsletter-mini-form input::placeholder {
+   color: #8C7D73;
+}
+
+html[data-theme="light"] .site-footer .newsletter-mini-form input:focus,
+html:not([data-theme="dark"]) .site-footer .newsletter-mini-form input:focus {
+   border-color: var(--color-bronze);
+   background-color: #FFFFFF;
+}
+
+html[data-theme="light"] .site-footer .footer-bottom,
+html:not([data-theme="dark"]) .site-footer .footer-bottom {
+   border-block-start: 1px solid rgba(59, 36, 24, 0.12);
+   color: var(--text-secondary);
+}
+
+html[data-theme="light"] .site-footer .footer-legal-links button,
+html:not([data-theme="dark"]) .site-footer .footer-legal-links button {
+   color: var(--text-secondary);
+}
+
+html[data-theme="light"] .site-footer .footer-legal-links button:hover,
+html:not([data-theme="dark"]) .site-footer .footer-legal-links button:hover {
+   color: var(--color-walnut-deep);
 }
