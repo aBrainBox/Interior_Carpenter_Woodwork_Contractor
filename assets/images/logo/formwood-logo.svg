@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 60" width="280" height="60" fill="none">
+  <!-- Brand Logo Mark (44x44) -->
+  <g transform="translate(4, 8) scale(1.833)" stroke="#C29B6B" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V10.5z" fill="#C29B6B" fill-opacity="0.12"/>
+    <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V10.5z"/>
+    <path d="M12 21v-6"/>
+    <path d="M8.5 21v-3.5a3.5 3.5 0 0 1 7 0V21"/>
+    <path d="M6 21v-5.5a6 6 0 0 1 12 0V21"/>
+  </g>
+  <!-- Typography -->
+  <text x="62" y="34" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="26" font-weight="700" letter-spacing="3.8" fill="#F6EFE4">FORMWOOD</text>
+  <text x="63" y="49" font-family="'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" letter-spacing="3.5" fill="#C29B6B">STUDIO</text>
+</svg>

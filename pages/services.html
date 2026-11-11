@@ -1,0 +1,1371 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Custom Interior Woodwork &amp; Carpentry Services | Formwood</title>
+  <meta name="description"
+    content="Explore Formwood's custom woodwork services: bespoke wardrobes, floating TV units, solid wooden doors, modular kitchens, wall panelling, and home furniture." />
+  <link rel="canonical" href="https://formwood-studio.example.com/pages/services.html" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/images/favicon.png" />
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Custom Interior Woodwork &amp; Carpentry Services | Formwood" />
+  <meta property="og:description"
+    content="Complete custom woodwork solutions for every room: wardrobes, TV walls, wooden doors, modular kitchens, and architectural panelling." />
+  <meta property="og:image" content="../assets/images/services/hero-services.jpg" />
+  <meta property="og:url" content="https://formwood-studio.example.com/pages/services.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap"
+    rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <!-- Base Stylesheet: Shared design tokens, reset, typography, and base components -->
+  <link rel="stylesheet" href="../assets/css/style.css?v=26" />
+
+  <!-- Strictly Isolated Responsive Views: Separate codes for Mobile, Tab, and 1024 Views -->
+  <link rel="stylesheet" href="../assets/css/mobile.css?v=23" media="(max-width: 767.98px)" />
+  <link rel="stylesheet" href="../assets/css/tab.css?v=33" media="(min-width: 768px) and (max-width: 1023.98px)" />
+  <link rel="stylesheet" href="../assets/css/desktop-1024.css?v=35" media="(min-width: 1024px)" />
+
+  <!-- Theme & Localization -->
+  <link rel="stylesheet" href="../assets/css/dark-mode.css?v=23" />
+  <link rel="stylesheet" href="../assets/css/rtl.css?v=23" />
+
+  <style>
+    @media (max-width: 767.98px) {
+      #turnkey-packages {
+        width: 100% !important;
+        overflow-x: hidden !important;
+      }
+      #turnkey-packages .container {
+        width: 100% !important;
+        max-width: 100% !important;
+        box-sizing: border-box !important;
+        padding-inline: var(--space-3) !important;
+        margin-inline: auto !important;
+      }
+      .packages-grid {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: var(--space-4) !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        box-sizing: border-box !important;
+        margin-inline: auto !important;
+      }
+      .package-card {
+        padding: var(--space-4) var(--space-3) !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        box-sizing: border-box !important;
+        text-align: start !important;
+        align-items: stretch !important;
+        margin-inline: auto !important;
+        overflow: hidden !important;
+      }
+      .package-card-header {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        text-align: center !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        box-sizing: border-box !important;
+      }
+      .package-card-header .eyebrow {
+        margin-inline: auto !important;
+        text-align: center !important;
+      }
+      .package-card-header h3,
+      .package-card-header p {
+        text-align: center !important;
+        margin-inline: auto !important;
+        max-width: 48ch !important;
+      }
+      .package-card-list {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        text-align: start !important;
+        padding: 0 !important;
+        margin: 0 0 var(--space-4) 0 !important;
+        box-sizing: border-box !important;
+      }
+      .package-card-list li {
+        display: flex !important;
+        align-items: flex-start !important;
+        justify-content: flex-start !important;
+        text-align: start !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        gap: 0.65rem !important;
+        box-sizing: border-box !important;
+      }
+      .package-card-list li span {
+        text-align: start !important;
+        min-width: 0 !important;
+        word-break: break-word !important;
+      }
+      .package-card-list li [data-icon] {
+        flex-shrink: 0 !important;
+        margin-block-start: 0.15rem !important;
+      }
+      .package-card .btn {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        white-space: normal !important;
+        padding: 0.75rem 1rem !important;
+        text-align: center !important;
+        align-self: stretch !important;
+        box-sizing: border-box !important;
+      }
+    }
+
+    @media (min-width: 768px) and (max-width: 1023.98px) {
+      .packages-grid {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: var(--space-5) !important;
+        align-items: stretch !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+      }
+      .package-card {
+        padding: var(--space-5) var(--space-4) !important;
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: space-between !important;
+        align-items: stretch !important;
+        box-sizing: border-box !important;
+        width: 100% !important;
+        min-width: 0 !important;
+        overflow: hidden !important;
+      }
+      .package-card-header {
+        text-align: center !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        margin-block-end: var(--space-4) !important;
+        border-block-end: 1px solid var(--border-subtle) !important;
+        padding-block-end: var(--space-3) !important;
+        width: 100% !important;
+      }
+      .package-card-header .eyebrow {
+        margin-inline: auto !important;
+        text-align: center !important;
+        display: flex !important;
+        width: fit-content !important;
+      }
+      .package-card-header h3 {
+        text-align: center !important;
+        margin-inline: auto !important;
+        font-size: 1.35rem !important;
+        min-height: 3.25rem !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        width: 100% !important;
+      }
+      .package-card-header p {
+        text-align: center !important;
+        margin-inline: auto !important;
+        font-size: 0.875rem !important;
+        min-height: 2.75rem !important;
+        width: 100% !important;
+      }
+      .package-card-list {
+        flex-grow: 1 !important;
+        margin: 0 0 var(--space-5) 0 !important;
+        padding: 0 !important;
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 0.85rem !important;
+        width: 100% !important;
+      }
+      .package-card-list li {
+        display: flex !important;
+        align-items: flex-start !important;
+        justify-content: flex-start !important;
+        text-align: start !important;
+        gap: 0.65rem !important;
+        font-size: 0.875rem !important;
+        line-height: 1.5 !important;
+      }
+      .package-card-list li span {
+        text-align: start !important;
+      }
+      .package-card-list li [data-icon] {
+        flex-shrink: 0 !important;
+        margin-block-start: 0.15rem !important;
+      }
+      .package-card .btn {
+        width: 100% !important;
+        max-width: 100% !important;
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        margin-inline: auto !important;
+        margin-block-start: auto !important;
+        align-self: stretch !important;
+        padding: 0.85rem 1rem !important;
+        font-size: 0.9rem !important;
+        font-weight: 600 !important;
+        white-space: nowrap !important;
+        box-sizing: border-box !important;
+        border-radius: var(--radius-sm) !important;
+      }
+    }
+  </style>
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Custom Interior Carpentry & Architectural Woodwork",
+    "provider": {
+      "@type": "HomeAndConstructionBusiness",
+      "name": "Formwood – Custom Interior & Woodwork Studio",
+      "telephone": "+1-800-966-3672"
+    },
+    "areaServed": "Austin & Metropolitan Area",
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Woodwork Services",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom Wardrobes" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "TV Units & Entertainment Walls" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom Wooden Doors" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Modular Kitchens & Complete Home Woodwork" } }
+      ]
+    }
+  }
+  </script>
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ========================================================================
+       HEADER & STICKY NAVBAR (Identical Across All Pages)
+       ======================================================================== -->
+  <header class="site-header" role="banner">
+    <div class="container navbar">
+      <a href="../index.html" class="brand-logo" aria-label="Formwood Custom Interior and Architectural Woodwork Home">
+        <span class="brand-logo-mark" data-icon="formwood-mark"></span>
+        <span class="brand-logo-text">
+          <span class="brand-name">FORMWOOD</span>
+          <span class="brand-tagline">STUDIO</span>
+        </span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <div class="nav-item">
+          <a href="../index.html" class="nav-link">Home 1</a>
+        </div>
+        <div class="nav-item">
+          <a href="home-2.html" class="nav-link">Home 2</a>
+        </div>
+        <div class="nav-item">
+          <a href="about.html" class="nav-link">About</a>
+        </div>
+        <div class="nav-item has-dropdown">
+          <a href="services.html" class="nav-link active" aria-current="page" aria-haspopup="true"
+            aria-expanded="false">
+            <span>Services</span>
+            <span data-icon="chevron-down"></span>
+          </a>
+          <div class="dropdown-menu" role="menu" aria-label="Woodwork Services Submenu">
+            <a href="#custom-wardrobes" class="dropdown-link" role="menuitem">
+              <span>Wardrobes</span>
+            </a>
+            <a href="#tv-units" class="dropdown-link" role="menuitem">
+              <span>TV Units</span>
+            </a>
+            <a href="#wooden-doors" class="dropdown-link" role="menuitem">
+              <span>Wooden Doors</span>
+            </a>
+            <a href="#additional-woodwork" class="dropdown-link" role="menuitem">
+              <span>Kitchens</span>
+            </a>
+            <a href="#additional-woodwork" class="dropdown-link" role="menuitem">
+              <span>Custom Furniture</span>
+            </a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a href="gallery.html" class="nav-link">Gallery</a>
+        </div>
+        <div class="nav-item">
+          <a href="contact.html" class="nav-link">Contact</a>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" id="theme-toggle" class="icon-btn header-theme-toggle theme-toggle" data-icon="moon"
+          aria-label="Switch to dark mode"></button>
+        <button type="button" id="rtl-toggle" class="icon-btn rtl-toggle header-rtl-toggle" aria-label="Switch to Right-to-Left layout"
+          aria-pressed="false">RTL</button>
+        <a href="home-2.html#collection" class="btn btn-pill-bronze nav-cta-desktop">
+          <span>Shop Collection</span>
+        </a>
+        <button type="button" id="mobile-menu-toggle" class="icon-btn mobile-menu-toggle" data-icon="menu"
+          aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer"></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-Over Drawer & Backdrop -->
+  <div id="mobile-drawer-backdrop" class="mobile-drawer-backdrop" aria-hidden="true"></div>
+  <div id="mobile-drawer" class="mobile-drawer" role="dialog" aria-label="Mobile Navigation">
+    <!-- Drawer Utility Toggles: Theme & RTL inside Hamburger Menu for Mobile & Tab -->
+    <div class="mobile-drawer-utilities">
+      <div class="drawer-toggles-group">
+        <button type="button" class="icon-btn theme-toggle drawer-theme-toggle" data-icon="moon" aria-label="Switch to dark mode"></button>
+        <button type="button" class="icon-btn rtl-toggle drawer-rtl-toggle" aria-label="Switch to Right-to-Left layout" aria-pressed="false">RTL</button>
+      </div>
+    </div>
+    <ul class="mobile-nav-list">
+      <li><a href="../index.html" class="mobile-nav-link"><span>Home 1</span></a></li>
+      <li><a href="home-2.html" class="mobile-nav-link"><span>Home 2</span></a></li>
+      <li><a href="about.html" class="mobile-nav-link"><span>About</span></a></li>
+      <li class="mobile-nav-item has-dropdown">
+        <button type="button" class="mobile-nav-link mobile-dropdown-toggle active" aria-expanded="false" aria-controls="mobile-services-submenu" aria-current="page">
+          <span>Services</span>
+          <span data-icon="chevron-down" class="dropdown-chevron"></span>
+        </button>
+        <div id="mobile-services-submenu" class="mobile-submenu">
+          <a href="#custom-wardrobes"><span>Wardrobes</span></a>
+          <a href="#tv-units"><span>TV Units</span></a>
+          <a href="#wooden-doors"><span>Wooden Doors</span></a>
+          <a href="#additional-woodwork"><span>Kitchens</span></a>
+          <a href="#additional-woodwork"><span>Custom Furniture</span></a>
+        </div>
+      </li>
+      <li><a href="gallery.html" class="mobile-nav-link"><span>Gallery</span></a></li>
+      <li><a href="contact.html" class="mobile-nav-link"><span>Contact</span></a></li>
+    </ul>
+    <div class="mobile-drawer-footer">
+      <a href="home-2.html#collection" class="btn btn-pill-bronze">
+        <span>Shop Collection</span>
+      </a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- ======================================================================
+         SECTION 1: SERVICES HERO
+         ====================================================================== -->
+    <section class="page-hero" aria-label="Services Hero">
+      <div class="page-hero-bg">
+        <picture>
+          <img src="../assets/images/services/hero-services.jpg"
+            alt="Comprehensive custom woodwork solutions spanning wardrobes, panelling, and doors" width="1600"
+            height="900" fetchpriority="high" />
+        </picture>
+      </div>
+      <div class="page-hero-overlay" aria-hidden="true"></div>
+      <div class="container page-hero-content">
+        <span class="eyebrow reveal">Architectural Carpentry &amp; Cabinetry</span>
+        <h1 class="reveal reveal-delay-1">Complete Woodwork Solutions for Every Space.</h1>
+        <p class="reveal reveal-delay-2">
+          From bespoke bedroom wardrobes and floating media walls to solid teak doors and turnkey residential
+          millwork—engineered to your exact floor plan.
+        </p>
+        <div class="hero-cta-group reveal reveal-delay-3" style="margin-block-end: 0;">
+          <a href="contact.html#site-visit-booking" class="btn btn-primary">
+            <span data-icon="calendar"></span>
+            <span>Request a Service Consultation</span>
+          </a>
+          <a href="#custom-wardrobes" class="btn btn-outline-light">
+            <span>Browse Capabilities</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 2: CUSTOM WARDROBES (Image Left / Content Right)
+         ====================================================================== -->
+    <section class="section" id="custom-wardrobes" aria-labelledby="wardrobes-heading">
+      <div class="container service-deep-block">
+        <div class="service-deep-visuals reveal">
+          <div class="media-frame" style="aspect-ratio: 12 / 8.5; width: 88%;">
+            <picture>
+              <img src="../assets/images/services/wardrobes-main.jpg"
+                alt="Bespoke floor-to-ceiling hinged and sliding wooden wardrobe system" width="1200" height="850"
+                loading="lazy" />
+            </picture>
+          </div>
+          <div class="media-frame service-secondary-img" style="aspect-ratio: 4 / 3;">
+            <picture>
+              <img src="../assets/images/services/wardrobes-detail.jpg"
+                alt="Custom velvet-lined wooden jewelry trays and compartmentalized wardrobe drawers" width="800"
+                height="600" loading="lazy" />
+            </picture>
+          </div>
+        </div>
+
+        <div class="service-deep-copy reveal reveal-delay-1">
+          <span class="eyebrow">01 / Bedroom &amp; Dressing Architecture</span>
+          <h2 id="wardrobes-heading">Wardrobes Designed Around Your Lifestyle.</h2>
+          <p class="section-subtitle">
+            We design internal wardrobe architecture from the inside out—mapping garment lengths, shoe collections,
+            luggage lofts, and jewelry compartments before crafting the exterior shutters.
+          </p>
+
+          <div class="service-options-pills" role="list" aria-label="Wardrobe Configurations">
+            <div class="service-option-tag" role="listitem"><span data-icon="check"></span><span>Sliding
+                Wardrobes</span></div>
+            <div class="service-option-tag" role="listitem"><span data-icon="check"></span><span>Hinged Wardrobes</span>
+            </div>
+            <div class="service-option-tag" role="listitem"><span data-icon="check"></span><span>Walk-in
+                Wardrobes</span></div>
+            <div class="service-option-tag" role="listitem"><span data-icon="check"></span><span>Floor-to-Ceiling</span>
+            </div>
+            <div class="service-option-tag" role="listitem"><span data-icon="check"></span><span>Built-in Alcove
+                Units</span></div>
+          </div>
+
+          <p style="color: var(--text-secondary); font-size: 0.95rem; margin-block-end: var(--space-4);">
+            Constructed with 18mm calibrated BWR marine plywood carcasses, linen-textured internal laminates, warm 3000K
+            door-sensor LED profiles, and soft-close German hardware.
+          </p>
+
+          <a href="contact.html#site-visit-booking" class="btn btn-walnut">
+            <span>Enquire About Wardrobes</span>
+            <span data-icon="arrow-right"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <hr class="bronze-divider" />
+
+    <!-- ======================================================================
+         SECTION 3: TV UNITS & ENTERTAINMENT WALLS (Content Left / Image Right)
+         ====================================================================== -->
+    <section class="section section-secondary" id="tv-units" aria-labelledby="tv-heading">
+      <div class="container service-deep-block reverse">
+        <div class="service-deep-copy reveal">
+          <span class="eyebrow">02 / Living &amp; Media Focal Points</span>
+          <h2 id="tv-heading">Make Your Living Room Stand Out.</h2>
+          <p class="section-subtitle">
+            Transform bare living room walls into sophisticated architectural statements that conceal every cable,
+            soundbar, and gaming console while celebrating natural wood grain.
+          </p>
+
+          <div class="service-options-pills" role="list" aria-label="TV Unit Configurations">
+            <div class="service-option-tag" role="listitem"><span data-icon="check"></span><span>Floating TV
+                Consoles</span></div>
+            <div class="service-option-tag" role="listitem"><span data-icon="check"></span><span>Wall-Mounted
+                Units</span></div>
+            <div class="service-option-tag" role="listitem"><span data-icon="check"></span><span>Full-Wall Media
+                Centers</span></div>
+            <div class="service-option-tag" role="listitem"><span data-icon="check"></span><span>Wooden Feature
+                Walls</span></div>
+            <div class="service-option-tag" role="listitem"><span data-icon="check"></span><span>Display Shelves</span>
+            </div>
+          </div>
+
+          <p style="color: var(--text-secondary); font-size: 0.95rem; margin-block-end: var(--space-4);">
+            Engineered with heavy-duty concealed wall brackets, ventilated media bays, acoustic fluted timber slats, and
+            dimmable cove lighting.
+          </p>
+
+          <a href="gallery.html" class="btn btn-walnut">
+            <span>Explore TV Unit Designs</span>
+            <span data-icon="arrow-right"></span>
+          </a>
+        </div>
+
+        <div class="service-deep-visuals reveal reveal-delay-1">
+          <div class="media-frame" style="aspect-ratio: 12 / 8.5; width: 88%;">
+            <picture>
+              <img src="../assets/images/services/tv-units-main.jpg"
+                alt="Full-wall architectural walnut entertainment unit with integrated ambient lighting" width="1200"
+                height="850" loading="lazy" />
+            </picture>
+          </div>
+          <div class="media-frame service-secondary-img" style="aspect-ratio: 4 / 3;">
+            <picture>
+              <img src="../assets/images/services/tv-units-detail.jpg"
+                alt="Floating fluted oak media console with concealed acoustic speaker mesh" width="800" height="600"
+                loading="lazy" />
+            </picture>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 4: CUSTOM WOODEN DOORS (Image Left / Content Right)
+         ====================================================================== -->
+    <section class="section" id="wooden-doors" aria-labelledby="doors-heading">
+      <div class="container service-deep-block">
+        <div class="service-deep-visuals reveal">
+          <div class="media-frame" style="aspect-ratio: 12 / 8.5; width: 88%;">
+            <picture>
+              <img src="../assets/images/services/doors-main.jpg"
+                alt="Bespoke solid Burma teak main entrance door with architectural doorframe" width="1200" height="850"
+                loading="lazy" />
+            </picture>
+          </div>
+          <div class="media-frame service-secondary-img" style="aspect-ratio: 4 / 3;">
+            <picture>
+              <img src="../assets/images/services/doors-detail.jpg"
+                alt="Flush veneer bedroom door with acoustic seal and brushed bronze lever" width="800" height="600"
+                loading="lazy" />
+            </picture>
+          </div>
+        </div>
+
+        <div class="service-deep-copy reveal reveal-delay-1">
+          <span class="eyebrow">03 / Architectural Portals</span>
+          <h2 id="doors-heading">Beautiful Doors. Lasting Impressions.</h2>
+          <p class="section-subtitle">
+            A handcrafted wooden door sets the tactile tone of your entire home. We craft heavy solid hardwood entrance
+            doors and flush acoustic interior doors complete with custom seasoned frames.
+          </p>
+
+          <div class="service-options-pills" role="list" aria-label="Door Configurations">
+            <div class="service-option-tag" role="listitem"><span data-icon="check"></span><span>Main Entrance
+                Doors</span></div>
+            <div class="service-option-tag" role="listitem"><span data-icon="check"></span><span>Bedroom Doors</span>
+            </div>
+            <div class="service-option-tag" role="listitem"><span data-icon="check"></span><span>Moisture-Sealed
+                Bathroom</span></div>
+            <div class="service-option-tag" role="listitem"><span data-icon="check"></span><span>Decorative Carved
+                Doors</span></div>
+            <div class="service-option-tag" role="listitem"><span data-icon="check"></span><span>Custom Hardwood
+                Frames</span></div>
+          </div>
+
+          <p style="color: var(--text-secondary); font-size: 0.95rem; margin-block-end: var(--space-4);">
+            Fitted with heavy-duty concealed 3D tectonic hinges, drop-down acoustic bottom seals, smart mortise lock
+            preparation, and weather-resistant exterior coatings.
+          </p>
+
+          <a href="contact.html#site-visit-booking" class="btn btn-walnut">
+            <span>Request Door Design</span>
+            <span data-icon="arrow-right"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 5: ADDITIONAL WOODWORK — 8 Image-Based Solutions
+         ====================================================================== -->
+    <section class="section section-alt" id="additional-woodwork" aria-labelledby="additional-heading">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Comprehensive Interior Millwork</span>
+          <h2 id="additional-heading">More Possibilities. One Expert Team.</h2>
+          <p class="section-subtitle">
+            Beyond wardrobes, media walls, and doors, our workshop fabricates every custom wooden element required for a
+            cohesive, turnkey residence.
+          </p>
+        </div>
+
+        <div class="additional-woodwork-grid">
+          <!-- 1. Modular Kitchen Cabinets -->
+          <article class="woodwork-tile media-frame reveal">
+            <picture>
+              <img src="../assets/images/services/add-modular-kitchen.jpg"
+                alt="Ergonomic modular kitchen cabinets crafted from marine ply and smoked oak veneer" width="800"
+                height="600" loading="lazy" />
+            </picture>
+            <div class="woodwork-tile-overlay">
+              <h3>Modular Kitchen Cabinets</h3>
+              <p>BWR marine-ply base units, tall pantries, and tandem drawer islands.</p>
+            </div>
+          </article>
+
+          <!-- 2. Wall Panelling -->
+          <article class="woodwork-tile media-frame reveal reveal-delay-1">
+            <picture>
+              <img src="../assets/images/services/add-wall-panelling.jpg"
+                alt="Geometric book-matched veneer and acoustic timber slat wall panelling" width="800" height="600"
+                loading="lazy" />
+            </picture>
+            <div class="woodwork-tile-overlay">
+              <h3>Wall Panelling</h3>
+              <p>Fluted acoustic slats, book-matched walnut cladding, and wainscoting.</p>
+            </div>
+          </article>
+
+          <!-- 3. Partitions -->
+          <article class="woodwork-tile media-frame reveal reveal-delay-2">
+            <picture>
+              <img src="../assets/images/services/add-partitions.jpg"
+                alt="Architectural floor-to-ceiling timber screen room divider between living and dining" width="800"
+                height="600" loading="lazy" />
+            </picture>
+            <div class="woodwork-tile-overlay">
+              <h3>Partitions</h3>
+              <p>Swiveling timber fins and architectural room dividers for open layouts.</p>
+            </div>
+          </article>
+
+          <!-- 4. Beds & Headboards -->
+          <article class="woodwork-tile media-frame reveal reveal-delay-3">
+            <picture>
+              <img src="../assets/images/services/add-beds-headboards.jpg"
+                alt="Custom hydraulic storage solid wood bed with extended wall-to-wall headboard" width="800"
+                height="600" loading="lazy" />
+            </picture>
+            <div class="woodwork-tile-overlay">
+              <h3>Beds &amp; Headboards</h3>
+              <p>Cantilevered solid wood beds, hydraulic storage bases, and headboard wraps.</p>
+            </div>
+          </article>
+
+          <!-- 5. Shoe Racks & Storage -->
+          <article class="woodwork-tile media-frame reveal">
+            <picture>
+              <img src="../assets/images/services/add-shoe-racks.jpg"
+                alt="Louvered teak foyer shoe cabinet with upholstered seating bench" width="800" height="600"
+                loading="lazy" />
+            </picture>
+            <div class="woodwork-tile-overlay">
+              <h3>Shoe Racks &amp; Storage</h3>
+              <p>Ventilated louvered foyer cabinets with integrated seating benches.</p>
+            </div>
+          </article>
+
+          <!-- 6. Bookshelves & Study Units -->
+          <article class="woodwork-tile media-frame reveal reveal-delay-1">
+            <picture>
+              <img src="../assets/images/services/add-bookshelves-study.jpg"
+                alt="Bespoke home library bookshelf with integrated floating study station" width="800" height="600"
+                loading="lazy" />
+            </picture>
+            <div class="woodwork-tile-overlay">
+              <h3>Bookshelves &amp; Study Units</h3>
+              <p>Zero-sag library walls and ergonomic home study workstations.</p>
+            </div>
+          </article>
+
+          <!-- 7. Office Furniture -->
+          <article class="woodwork-tile media-frame reveal reveal-delay-2">
+            <picture>
+              <img src="../assets/images/services/add-office-furniture.jpg"
+                alt="Handcrafted solid walnut executive desk and credenza for private offices" width="800" height="600"
+                loading="lazy" />
+            </picture>
+            <div class="woodwork-tile-overlay">
+              <h3>Office Furniture</h3>
+              <p>Executive hardwood desks, boardroom tables, and acoustic studio cabinetry.</p>
+            </div>
+          </article>
+
+          <!-- 8. Complete Home Woodwork -->
+          <article class="woodwork-tile media-frame reveal reveal-delay-3">
+            <picture>
+              <img src="../assets/images/services/add-complete-home.jpg"
+                alt="Turnkey end-to-end residential woodwork crafted under one roof" width="800" height="600"
+                loading="lazy" />
+            </picture>
+            <div class="woodwork-tile-overlay">
+              <h3>Complete Home Woodwork</h3>
+              <p>Single-window turnkey execution across every room of your residence.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 6: CRAFTSMANSHIP & TECHNICAL STANDARDS (6 Tilt Cards)
+         ====================================================================== -->
+    <section class="section" id="joinery-standards" aria-labelledby="standards-heading">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Engineered Joinery Excellence</span>
+          <h2 id="standards-heading">Craftsmanship Beneath the Surface.</h2>
+          <p class="section-subtitle">
+            The technical benchmarks and structural integrity that set Formwood studio woodwork apart from mass-produced
+            modular units and unregulated carpentry.
+          </p>
+        </div>
+
+        <div class="cards-grid-3">
+          <!-- Spec Card 1 -->
+          <article class="tilt-card reveal">
+            <div class="card-icon-badge" data-icon="layers" aria-hidden="true"></div>
+            <h3>IS:710 Marine Hardwood Core</h3>
+            <p>100% boiling-water-resistant calibrated hardwood plywood with cross-laminated plies, zero internal core
+              voids, and anti-termite treatment.</p>
+          </article>
+
+          <!-- Spec Card 2 -->
+          <article class="tilt-card reveal reveal-delay-1">
+            <div class="card-icon-badge" data-icon="award" aria-hidden="true"></div>
+            <h3>Hydraulic Cold-Press Veneering</h3>
+            <p>Natural architectural veneers and laminates bonded under 150-ton uniform hydraulic pressure using low-VOC
+              thermosetting resin for lifetime adhesion.</p>
+          </article>
+
+          <!-- Spec Card 3 -->
+          <article class="tilt-card reveal reveal-delay-2">
+            <div class="card-icon-badge" data-icon="shield-check" aria-hidden="true"></div>
+            <h3>PUR Zero-Joint Edge Banding</h3>
+            <p>1.5mm to 2mm impact-resistant edge bands applied with moisture-proof reactive polyurethane (PUR) adhesive
+              that permanently seals edges against steam.</p>
+          </article>
+
+          <!-- Spec Card 4 -->
+          <article class="tilt-card reveal">
+            <div class="card-icon-badge" data-icon="wrench" aria-hidden="true"></div>
+            <h3>Concealed German Hardware</h3>
+            <p>Precision-engineered Blum and Hettich soft-close drawer slides, Aventos bi-fold lift systems, and 3D
+              tectonic hinges tested for 200,000 motion cycles.</p>
+          </article>
+
+          <!-- Spec Card 5 -->
+          <article class="tilt-card reveal reveal-delay-1">
+            <div class="card-icon-badge" data-icon="sparkles" aria-hidden="true"></div>
+            <h3>Multi-Stage Italian PU Finishes</h3>
+            <p>Dust-free spray booth application of Italian polyurethane pigmented and natural clear lacquers,
+              customized from 5% super-matte to 95% piano gloss.</p>
+          </article>
+
+          <!-- Spec Card 6 -->
+          <article class="tilt-card reveal reveal-delay-2">
+            <div class="card-icon-badge" data-icon="home" aria-hidden="true"></div>
+            <h3>Architectural Warm LED Profiles</h3>
+            <p>Concealed 45° frosted aluminum extrusions with warm 3000K diffused LED strip channels, invisible wiring
+              chases, and magnetic proximity door sensors.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 7: ROOM-BY-ROOM TURNKEY PACKAGES
+         ====================================================================== -->
+    <section class="section section-secondary" id="turnkey-packages" aria-labelledby="packages-heading">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Turnkey Interior Packages</span>
+          <h2 id="packages-heading">Cohesive Woodwork Packages for Every Room.</h2>
+          <p class="section-subtitle">
+            Engineered and fabricated under one studio roof to guarantee seamless grain continuity, coordinated hardware
+            finishes, and a single point of accountability.
+          </p>
+        </div>
+
+        <div class="packages-grid">
+          <!-- Package 1: Master Suite -->
+          <article class="package-card reveal">
+            <div class="package-card-header">
+              <span class="eyebrow" style="margin-block-end: 0.25rem;">Suite Package 01</span>
+              <h3>The Master Bedroom Suite</h3>
+              <p>End-to-end bedroom architecture designed for restful luxury and organized living.</p>
+            </div>
+            <ul class="package-card-list">
+              <li>
+                <span data-icon="check-circle"></span>
+                <span><strong>Floor-to-Ceiling Wardrobe:</strong> Sliding or hinged shutters with custom linen interior
+                  organizer and velvet jewelry drawers.</span>
+              </li>
+              <li>
+                <span data-icon="check-circle"></span>
+                <span><strong>Cantilevered Platform Bed:</strong> Solid ash frame with rounded corners, hydraulic
+                  storage underbed, and cushioned headboard wrap.</span>
+              </li>
+              <li>
+                <span data-icon="check-circle"></span>
+                <span><strong>Integrated Floating Bedside Consoles:</strong> Dual soft-close drawer units with wireless
+                  charging cutouts.</span>
+              </li>
+              <li>
+                <span data-icon="check-circle"></span>
+                <span><strong>Dressing Vanity &amp; Mirror:</strong> Fluted panel dresser with illuminated frameless LED
+                  mirror and accessory divider trays.</span>
+              </li>
+            </ul>
+            <a href="contact.html#site-visit-booking" class="btn btn-walnut">
+              <span>Enquire About Master Suite</span>
+              <span data-icon="arrow-right"></span>
+            </a>
+          </article>
+
+          <!-- Package 2: Living & Media -->
+          <article class="package-card reveal reveal-delay-1">
+            <div class="package-card-header">
+              <span class="eyebrow" style="margin-block-end: 0.25rem;">Suite Package 02</span>
+              <h3>Living &amp; Entertainment Lounge</h3>
+              <p>Turn your living wall into an acoustically tuned, wire-free architectural centerpiece.</p>
+            </div>
+            <ul class="package-card-list">
+              <li>
+                <span data-icon="check-circle"></span>
+                <span><strong>Acoustic Fluted Feature Wall:</strong> Book-matched American walnut or natural oak slats
+                  backed with acoustic felt backing.</span>
+              </li>
+              <li>
+                <span data-icon="check-circle"></span>
+                <span><strong>Floating Media Credenza:</strong> Ventilated AV storage with IR-transparent fluted front
+                  and acoustic speaker mesh.</span>
+              </li>
+              <li>
+                <span data-icon="check-circle"></span>
+                <span><strong>Concealed Chases &amp; Access Panels:</strong> Hidden cable pathways for gaming consoles,
+                  soundbars, and subwoofers.</span>
+              </li>
+              <li>
+                <span data-icon="check-circle"></span>
+                <span><strong>Architectural Timber Screen:</strong> Floor-to-ceiling swiveling timber fins defining
+                  dining and lounge transitions.</span>
+              </li>
+            </ul>
+            <a href="contact.html#site-visit-booking" class="btn btn-walnut">
+              <span>Enquire About Living Lounge</span>
+              <span data-icon="arrow-right"></span>
+            </a>
+          </article>
+
+          <!-- Package 3: Gourmet Kitchen & Dining -->
+          <article class="package-card reveal">
+            <div class="package-card-header">
+              <span class="eyebrow" style="margin-block-end: 0.25rem;">Suite Package 03</span>
+              <h3>Gourmet Kitchen &amp; Pantry</h3>
+              <p>Heavy-duty boiling-water-resistant cabinetry engineered for demanding culinary environments.</p>
+            </div>
+            <ul class="package-card-list">
+              <li>
+                <span data-icon="check-circle"></span>
+                <span><strong>710-Grade Marine Ply Carcasses:</strong> Calibrated waterproof base cabinets with aluminum
+                  sink-basin drip trays.</span>
+              </li>
+              <li>
+                <span data-icon="check-circle"></span>
+                <span><strong>Tandem Box Drawers:</strong> Heavy-duty Blum Antaro/Legrabox drawers with internal spice
+                  racks and bottle pullouts.</span>
+              </li>
+              <li>
+                <span data-icon="check-circle"></span>
+                <span><strong>Tall Larder &amp; Appliance Garage:</strong> Bi-fold pocket doors concealing coffee bar
+                  and countertop appliances.</span>
+              </li>
+              <li>
+                <span data-icon="check-circle"></span>
+                <span><strong>Breakfast Island &amp; Bar:</strong> Solid timber waterfall counter extension paired with
+                  under-counter storage cabinets.</span>
+              </li>
+            </ul>
+            <a href="contact.html#site-visit-booking" class="btn btn-walnut">
+              <span>Enquire About Kitchens</span>
+              <span data-icon="arrow-right"></span>
+            </a>
+          </article>
+
+          <!-- Package 4: Executive Study & Library -->
+          <article class="package-card reveal reveal-delay-1">
+            <div class="package-card-header">
+              <span class="eyebrow" style="margin-block-end: 0.25rem;">Suite Package 04</span>
+              <h3>Executive Study &amp; Library</h3>
+              <p>Inspiring, whisper-quiet workspaces crafted with solid timber warmth and intelligent storage.</p>
+            </div>
+            <ul class="package-card-list">
+              <li>
+                <span data-icon="check-circle"></span>
+                <span><strong>Zero-Sag Library Wall:</strong> Solid timber reinforced 25mm shelves engineered to support
+                  heavy book volumes without bowing.</span>
+              </li>
+              <li>
+                <span data-icon="check-circle"></span>
+                <span><strong>Floating Executive Desk:</strong> Cantilevered walnut or white oak desk with leather
+                  desk-mat inlay and pencil drawers.</span>
+              </li>
+              <li>
+                <span data-icon="check-circle"></span>
+                <span><strong>Concealed Wire Management:</strong> Integrated pop-up power modules, cable raceways, and
+                  concealed printer pull-out tray.</span>
+              </li>
+              <li>
+                <span data-icon="check-circle"></span>
+                <span><strong>Display Glass Cabinets:</strong> Anodized bronze aluminum framed fluted glass doors with
+                  recessed vertical LED spotlights.</span>
+              </li>
+            </ul>
+            <a href="contact.html#site-visit-booking" class="btn btn-walnut">
+              <span>Enquire About Study Units</span>
+              <span data-icon="arrow-right"></span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 8: QUALITY COMPARISON MATRIX
+         ====================================================================== -->
+    <section class="section section-alt" id="service-comparison" aria-labelledby="comparison-heading">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Transparent Standards</span>
+          <h2 id="comparison-heading">Why Custom Woodwork Outlasts Flatpack Modular.</h2>
+          <p class="section-subtitle">
+            A side-by-side benchmark comparing materials, precision tolerances, and long-term durability across
+            different interior carpentry methods.
+          </p>
+        </div>
+
+        <div class="comparison-table-wrapper reveal">
+          <table class="comparison-table" aria-label="Woodwork Quality Comparison Matrix">
+            <thead>
+              <tr>
+                <th scope="col" style="width: 25%;">Quality Benchmark</th>
+                <th scope="col" class="col-highlight" style="width: 30%;">
+                  <span>Formwood Custom Studio</span>
+                </th>
+                <th scope="col" style="width: 23%;">Factory Flatpack Modular</th>
+                <th scope="col" style="width: 22%;">Local On-Site Carpentry</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="comparison-feature-name">Core Substrate Material</td>
+                <td class="col-highlight">
+                  <span class="comparison-status-good"><span data-icon="check"></span> 100% Calibrated IS:710 Marine
+                    Hardwood Plywood</span>
+                </td>
+                <td>
+                  <span class="comparison-status-warn">Particle Board / Low-Density MDF (vulnerable to water)</span>
+                </td>
+                <td>
+                  <span class="comparison-status-warn">Uncalibrated commercial ply (uneven thickness)</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="comparison-feature-name">Measurement &amp; Fit</td>
+                <td class="col-highlight">
+                  <span class="comparison-status-good"><span data-icon="check"></span> Millimeter 3D laser survey (True
+                    floor-to-ceiling fit)</span>
+                </td>
+                <td>
+                  <span class="comparison-status-warn">Fixed standard module sizes (requires large filler panels)</span>
+                </td>
+                <td>
+                  <span class="comparison-status-warn">Manual tape measurement (visible alignment variances)</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="comparison-feature-name">On-Site Disruption &amp; Dust</td>
+                <td class="col-highlight">
+                  <span class="comparison-status-good"><span data-icon="check"></span> 85% Off-site studio
+                    pre-fabrication (Clean 3–5 day fitting)</span>
+                </td>
+                <td>
+                  <span class="comparison-status-good"><span data-icon="check"></span> 2–3 Days quick assembly (Minimal
+                    flexibility)</span>
+                </td>
+                <td>
+                  <span class="comparison-status-warn">4–8 Weeks of sawing dust, toxic fumes &amp; noise in home</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="comparison-feature-name">Edge Banding Adhesive</td>
+                <td class="col-highlight">
+                  <span class="comparison-status-good"><span data-icon="check"></span> Reactive Polyurethane (PUR)
+                    waterproof zero-joint seal</span>
+                </td>
+                <td>
+                  <span class="comparison-status-warn">Standard EVA hot-melt glue (can soften near ovens/steam)</span>
+                </td>
+                <td>
+                  <span class="comparison-status-warn">Manual contact adhesive (frequent peeling &amp; bubbling)</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="comparison-feature-name">Hardware &amp; Motion Fittings</td>
+                <td class="col-highlight">
+                  <span class="comparison-status-good"><span data-icon="check"></span> Blum &amp; Hettich German
+                    soft-close (Lifetime warranty)</span>
+                </td>
+                <td>
+                  <span class="comparison-status-warn">Unbranded OEM slide channels (prone to sticking &amp; sag)</span>
+                </td>
+                <td>
+                  <span class="comparison-status-warn">Local wholesale hinges (frequent door sagging &amp; noise)</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="comparison-feature-name">Surface Finishing Integrity</td>
+                <td class="col-highlight">
+                  <span class="comparison-status-good"><span data-icon="check"></span> Italian PU coatings applied in
+                    dust-free spray booth</span>
+                </td>
+                <td>
+                  <span class="comparison-status-warn">Paper foil or thin PVC foil wraps (prone to chips)</span>
+                </td>
+                <td>
+                  <span class="comparison-status-warn">Hand roller / brush lacquer on-site (dust particles
+                    trapped)</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="comparison-feature-name">Warranty &amp; Aftercare</td>
+                <td class="col-highlight">
+                  <span class="comparison-status-good"><span data-icon="check"></span> 10-Year structural guarantee +
+                    Annual service tune-ups</span>
+                </td>
+                <td>
+                  <span class="comparison-status-warn">1-Year limited manufacturer defect warranty only</span>
+                </td>
+                <td>
+                  <span class="comparison-status-warn">Verbal assurance with no legal post-handover backing</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 9: 5-STAGE WORK PROCESS (Timeline)
+         ====================================================================== -->
+    <section class="section section-dark" id="service-process" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">How We Deliver</span>
+          <h2 id="process-heading">Our Five-Stage Woodwork Service Process.</h2>
+          <p class="section-subtitle">
+            A disciplined methodology engineered to deliver millimeter precision, zero home disruption, and on-schedule
+            handover.
+          </p>
+        </div>
+
+        <ol class="process-timeline">
+          <li class="process-step reveal">
+            <div class="process-step-number">01</div>
+            <h3>In-Home Laser Survey</h3>
+            <p>We visit your residence with digital laser scanners to map wall plumb, electrical points, ceiling
+              variances, and catalog your storage inventory.</p>
+          </li>
+          <li class="process-step reveal reveal-delay-1">
+            <div class="process-step-number">02</div>
+            <h3>3D CAD &amp; Swatch Review</h3>
+            <p>Review comprehensive 3D elevations, internal drawer partition schedules, and physical hardwood, veneer,
+              and hardware samples.</p>
+          </li>
+          <li class="process-step reveal reveal-delay-2">
+            <div class="process-step-number">03</div>
+            <h3>Off-Site Studio Crafting</h3>
+            <p>Carcasses, doors, and shutters are cut, grooved, hydraulic-pressed, PUR edge-banded, and PU finished in
+              our dust-controlled workshop.</p>
+          </li>
+          <li class="process-step reveal reveal-delay-3">
+            <div class="process-step-number">04</div>
+            <h3>Dust-Free In-Home Fitting</h3>
+            <p>Pre-drilled modular joinery units are installed by our salaried master carpenters using HEPA vacuum dust
+              extractors and floor protection.</p>
+          </li>
+          <li class="process-step reveal reveal-delay-4">
+            <div class="process-step-number">05</div>
+            <h3>Calibration &amp; 10-Yr Handover</h3>
+            <p>Every hinge reveal gap and drawer slide damper is micro-adjusted to perfection, followed by a quality
+              inspection and 10-year warranty certificate.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 10: SERVICES FAQ ACCORDION
+         ====================================================================== -->
+    <section class="section section-secondary" id="service-faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Service Questions</span>
+          <h2 id="faq-heading">Frequently Asked Questions.</h2>
+          <p class="section-subtitle">
+            Everything you need to know about our project lead times, timber grades, architect collaboration, and
+            warranty coverage.
+          </p>
+        </div>
+
+        <div class="faq-accordion reveal">
+          <!-- Q1 -->
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="srv-faq-1" id="srv-faq-btn-1">
+              <span>1. How long does a typical custom wardrobe or complete home woodwork project take?</span>
+              <span data-icon="chevron-down"></span>
+            </button>
+            <div id="srv-faq-1" class="faq-content" role="region" aria-labelledby="srv-faq-btn-1">
+              <p>
+                Individual units (such as a bespoke wardrobe, floating media wall, or custom entrance door) take
+                approximately 2 to 3 weeks for studio crafting and 2 to 4 days for on-site installation. Complete home
+                woodwork commissions typically span 5 to 7 weeks from 3D shop drawing approval to final handover, with
+                only the final 5 to 8 days taking place on site.
+              </p>
+            </div>
+          </div>
+
+          <!-- Q2 -->
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="srv-faq-2"
+              id="srv-faq-btn-2">
+              <span>2. Can Formwood work with blueprints provided by our interior designer or architect?</span>
+              <span data-icon="chevron-down"></span>
+            </button>
+            <div id="srv-faq-2" class="faq-content" role="region" aria-labelledby="srv-faq-btn-2" hidden>
+              <p>
+                Yes. More than half of our commissions are collaborations with independent interior architects, design
+                studios, and luxury homebuilders. We take your designer's conceptual CAD drawings and translate them
+                into production-ready joinery shop drawings, provide timber veneer grain matching boards, and handle the
+                entire technical fabrication.
+              </p>
+            </div>
+          </div>
+
+          <!-- Q3 -->
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="srv-faq-3"
+              id="srv-faq-btn-3">
+              <span>3. What materials and timber species do you recommend for high-moisture rooms?</span>
+              <span data-icon="chevron-down"></span>
+            </button>
+            <div id="srv-faq-3" class="faq-content" role="region" aria-labelledby="srv-faq-btn-3" hidden>
+              <p>
+                For modular kitchens, vanity units, and laundry areas, we exclusively use IS:710 certified
+                Boiling-Water-Resistant (BWR) marine plywood or high-density water-resistant HDHMR boards. Shutters are
+                edge-banded with waterproof PUR glue or finished with multi-coat moisture-cure polyurethane coatings to
+                prevent steam ingress. For solid timber doors, we recommend naturally oily, decay-resistant hardwoods
+                such as seasoned Burma Teak or White Oak.
+              </p>
+            </div>
+          </div>
+
+          <!-- Q4 -->
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="srv-faq-4"
+              id="srv-faq-btn-4">
+              <span>4. How do you manage dust and disruption during on-site installation?</span>
+              <span data-icon="chevron-down"></span>
+            </button>
+            <div id="srv-faq-4" class="faq-content" role="region" aria-labelledby="srv-faq-btn-4" hidden>
+              <p>
+                Unlike traditional on-site carpenters who saw raw plywood and apply smelly lacquers inside your
+                residence for months, Formwood performs over 85% of cutting, routing, sanding, edge-banding, and
+                finishing inside our off-site studio. On site, our team only performs clean mechanical modular assembly
+                using vacuum-connected tools, protective floor runners, and dust barriers.
+              </p>
+            </div>
+          </div>
+
+          <!-- Q5 -->
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="srv-faq-5"
+              id="srv-faq-btn-5">
+              <span>5. Can you incorporate concealed LED lighting, smart locks, and hidden safes?</span>
+              <span data-icon="chevron-down"></span>
+            </button>
+            <div id="srv-faq-5" class="faq-content" role="region" aria-labelledby="srv-faq-btn-5" hidden>
+              <p>
+                Yes. We regularly route concealed aluminum channels for warm 3000K LED profile strips with magnetic reed
+                door switches, conceal wire raceways for entertainment consoles, and integrate digital biometric locks
+                into main doors and wardrobe jewelry compartments. We also build secret lockable compartments and
+                reinforced safe enclosures within wardrobe architecture.
+              </p>
+            </div>
+          </div>
+
+          <!-- Q6 -->
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="srv-faq-6"
+              id="srv-faq-btn-6">
+              <span>6. What is included in your 10-Year Craftsmanship Warranty?</span>
+              <span data-icon="chevron-down"></span>
+            </button>
+            <div id="srv-faq-6" class="faq-content" role="region" aria-labelledby="srv-faq-btn-6" hidden>
+              <p>
+                Our 10-Year Warranty provides comprehensive coverage against structural carcass sagging, core
+                delamination, joint failure, and termite/borer infestation under normal indoor conditions. In addition,
+                all Blum, Hettich, and Häfele hardware fittings carry their original manufacturer lifetime warranties.
+                We also include a complimentary 12-month post-handover site tune-up to re-align any hinges or dampers
+                after your first year of seasonal humidity changes.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 6: ENQUIRY CTA
+         ====================================================================== -->
+    <section class="section" id="service-enquiry-cta" aria-labelledby="enquiry-heading">
+      <div class="container">
+        <div class="cta-banner-box reveal">
+          <span class="eyebrow">Custom Specification &amp; Estimation</span>
+          <h2 id="enquiry-heading">Tell Us What You Want to Build.</h2>
+          <p>
+            Share your floor plan or invite our master carpenters for an on-site measurement. We will prepare a tailored
+            layout and transparent material quotation.
+          </p>
+
+          <div class="hero-cta-group" style="justify-content: center; margin-block-end: 0;">
+            <a href="contact.html#site-visit-booking" class="btn btn-primary">
+              <span data-icon="message-circle"></span>
+              <span>Get a Free Consultation</span>
+            </a>
+            <a href="contact.html#site-visit-booking" class="btn btn-outline-light">
+              <span data-icon="calendar"></span>
+              <span>Book a Site Visit</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       FOOTER (5 Columns + Bottom Bar, Identical Across All Pages)
+       ======================================================================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="../index.html" class="brand-logo" style="margin-block-end: 1rem;" aria-label="Formwood Home">
+            <span class="brand-logo-mark" data-icon="formwood-mark"></span>
+            <span class="brand-logo-text">
+              <span class="brand-name">FORMWOOD</span>
+              <span class="brand-tagline">STUDIO</span>
+            </span>
+          </a>
+          <p>
+            Bespoke interior carpentry and architectural woodwork studio crafting heirloom wardrobes, kitchens, doors,
+            and living spaces.
+          </p>
+          <form class="newsletter-mini-form" aria-label="Subscribe to Formwood Design Notes">
+            <label for="footer-email-srv" class="sr-only">Email address</label>
+            <input type="email" id="footer-email-srv" placeholder="Your email for timber notes..." required />
+            <button type="submit" class="btn btn-primary"
+              style="min-height: 42px; padding: 0.5rem 1rem;">Subscribe</button>
+            <span class="newsletter-feedback" aria-live="polite" style="font-size: 0.8rem;"></span>
+          </form>
+        </div>
+
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home 1</a></li>
+            <li><a href="home-2.html">Home 2</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Our Services</h3>
+          <ul class="footer-links">
+            <li><a href="#custom-wardrobes">Custom Wardrobes</a></li>
+            <li><a href="#tv-units">TV Units</a></li>
+            <li><a href="#wooden-doors">Wooden Doors</a></li>
+            <li><a href="#additional-woodwork">Modular Kitchens</a></li>
+            <li><a href="#additional-woodwork">Wall Panelling</a></li>
+            <li><a href="#additional-woodwork">Custom Furniture</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <span data-icon="phone"></span>
+              <a href="tel:+18009663672">+1 (800) 966-3672</a>
+            </li>
+            <li class="footer-contact-item">
+              <span data-icon="mail"></span>
+              <a href="mailto:studio@formwoodcraft.com">studio@formwoodcraft.com</a>
+            </li>
+            <li class="footer-contact-item">
+              <span data-icon="map-pin"></span>
+              <span>420 Artisan Timber Ave, Design District, Austin, TX 78701</span>
+            </li>
+            <li class="footer-contact-item">
+              <span data-icon="clock"></span>
+              <span>Mon – Sat: 9:00 AM – 7:00 PM</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Follow Our Craft</h3>
+          <p style="font-size: 0.9rem; margin-block-end: 1rem;">
+            Behind-the-scenes joinery, timber selection, and completed home tours.
+          </p>
+          <div class="social-links">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link"
+              aria-label="Formwood on Instagram" data-icon="instagram"></a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-link"
+              aria-label="Formwood on Facebook" data-icon="facebook"></a>
+            <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" class="social-link"
+              aria-label="Formwood on Pinterest" data-icon="pinterest"></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-link"
+              aria-label="Formwood on YouTube" data-icon="youtube"></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Formwood. All Rights Reserved.</p>
+        <div class="footer-legal-links">
+          <button type="button" data-policy-trigger="privacy">Privacy Policy</button>
+          <button type="button" data-policy-trigger="terms">Terms &amp; Conditions</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Accessible Legal Policy Modal -->
+  <div id="policy-modal" class="policy-modal" role="dialog" aria-modal="true" aria-hidden="true"
+    aria-labelledby="policy-modal-title">
+    <div class="policy-dialog">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-block-end: 1rem;">
+        <h2 id="policy-modal-title" style="font-size: 1.6rem;">Privacy Policy</h2>
+        <button type="button" class="icon-btn" data-policy-close data-icon="x" aria-label="Close dialog"
+          style="color: var(--text-primary); border-color: var(--border-subtle);"></button>
+      </div>
+      <div id="policy-modal-body"></div>
+    </div>
+  </div>
+
+  <script defer src="../assets/js/main.js?v=4"></script>
+  <!-- Scroll to Top Button -->
+  <button type="button" id="scroll-to-top" class="scroll-to-top" aria-label="Scroll to top of page"
+    title="Scroll to top">
+    <span data-icon="arrow-up"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+        fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m5 12 7-7 7 7" />
+        <path d="M12 19V5" />
+      </svg></span>
+  </button>
+
+</body>
+
+</html>

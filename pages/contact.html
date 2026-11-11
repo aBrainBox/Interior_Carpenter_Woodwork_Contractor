@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us &amp; Book a Free Site Visit | Formwood Studio</title>
+  <meta name="description"
+    content="Schedule a complimentary on-site woodwork measurement and consultation with Formwood Studio. Get custom estimates for wardrobes, kitchens, doors, and interiors." />
+  <link rel="canonical" href="https://formwood-studio.example.com/pages/contact.html" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/images/favicon.png" />
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Contact Us &amp; Book a Free Site Visit | Formwood Studio" />
+  <meta property="og:description"
+    content="Let's talk about your next woodwork project. Book a complimentary site visit, laser measurement, and timber sample consultation." />
+  <meta property="og:image" content="../assets/images/contact/hero-contact.jpg" />
+  <meta property="og:url" content="https://formwood-studio.example.com/pages/contact.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap"
+    rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <!-- Base Stylesheet: Shared design tokens, reset, typography, and base components -->
+  <link rel="stylesheet" href="../assets/css/style.css?v=26" />
+
+  <!-- Strictly Isolated Responsive Views: Separate codes for Mobile, Tab, and 1024 Views -->
+  <link rel="stylesheet" href="../assets/css/mobile.css?v=25" media="(max-width: 767.98px)" />
+  <link rel="stylesheet" href="../assets/css/tab.css?v=33" media="(min-width: 768px) and (max-width: 1023.98px)" />
+  <link rel="stylesheet" href="../assets/css/desktop-1024.css?v=35" media="(min-width: 1024px)" />
+
+  <!-- Theme & Localization -->
+  <link rel="stylesheet" href="../assets/css/dark-mode.css?v=25" />
+  <link rel="stylesheet" href="../assets/css/rtl.css?v=25" />
+
+  <!-- Mobile View Alignment Fixes (Contact Page) -->
+  <style>
+    @media (max-width: 767.98px) {
+      .contact-planning-panel .highlight-stack,
+      .highlight-stack {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 0.75rem !important;
+        width: 100% !important;
+        margin-block-start: var(--space-3) !important;
+        text-align: start !important;
+      }
+
+      .contact-planning-panel .highlight-item,
+      .highlight-stack .highlight-item {
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: flex-start !important;
+        justify-content: flex-start !important;
+        text-align: start !important;
+        gap: var(--space-3) !important;
+        padding: var(--space-3) !important;
+        background-color: var(--bg-secondary) !important;
+        border-inline-start: 3px solid var(--color-bronze) !important;
+        border-radius: 0 var(--radius-sm) var(--radius-sm) 0 !important;
+        box-shadow: var(--shadow-sm) !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+      }
+
+      .contact-planning-panel .highlight-item > div:not(.highlight-icon),
+      .highlight-stack .highlight-item > div:not(.highlight-icon) {
+        flex: 1 1 auto !important;
+        min-width: 0 !important;
+        text-align: start !important;
+      }
+
+      .contact-planning-panel .highlight-item h3,
+      .highlight-stack .highlight-item h3 {
+        text-align: start !important;
+        margin-inline: 0 !important;
+        margin-block-end: 0.25rem !important;
+        font-size: 0.95rem !important;
+        font-weight: 700 !important;
+        line-height: 1.35 !important;
+        color: var(--text-primary) !important;
+      }
+
+      .contact-planning-panel .highlight-item p,
+      .highlight-stack .highlight-item p {
+        text-align: start !important;
+        margin-inline: 0 !important;
+        margin-block-end: 0 !important;
+        font-size: 0.85rem !important;
+        line-height: 1.5 !important;
+        color: var(--text-secondary) !important;
+      }
+
+      .contact-planning-panel .highlight-icon,
+      .highlight-stack .highlight-icon {
+        width: 38px !important;
+        height: 38px !important;
+        border-radius: var(--radius-sm) !important;
+        background-color: rgba(164, 126, 79, 0.15) !important;
+        color: var(--color-walnut) !important;
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        flex-shrink: 0 !important;
+        margin-block-start: 2px !important;
+      }
+
+      .studio-map-wrapper {
+        position: relative !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: 280px !important;
+        border-radius: var(--radius-md) !important;
+        overflow: hidden !important;
+      }
+
+      .studio-map-iframe {
+        width: 100% !important;
+        height: 230px !important;
+        min-height: 230px !important;
+        display: block !important;
+      }
+
+      .studio-map-overlay-bar {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        text-align: center !important;
+        gap: 0.45rem !important;
+        padding: 0.75rem 0.85rem !important;
+        background: linear-gradient(135deg, #26160E 0%, #3B2418 100%) !important;
+        border-top: 1px solid var(--border-bronze) !important;
+        color: var(--color-ivory) !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+      }
+
+      .studio-map-overlay-bar .map-pin-label {
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        text-align: center !important;
+        gap: 0.45rem !important;
+        font-size: 0.825rem !important;
+        font-weight: 600 !important;
+        color: var(--color-bronze-light) !important;
+        line-height: 1.35 !important;
+      }
+
+      .studio-map-overlay-bar .map-pin-label [data-icon] svg,
+      .studio-map-overlay-bar .map-pin-label svg {
+        width: 15px !important;
+        height: 15px !important;
+        flex-shrink: 0 !important;
+        color: var(--color-bronze-light) !important;
+      }
+
+      .studio-map-overlay-bar a {
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 0.35rem !important;
+        font-size: 0.8125rem !important;
+        font-weight: 600 !important;
+        color: var(--color-ivory) !important;
+        text-decoration: underline !important;
+        text-underline-offset: 3px !important;
+        white-space: nowrap !important;
+        padding: 0.2rem 0.5rem !important;
+      }
+
+      .studio-map-overlay-bar a [data-icon] svg,
+      .studio-map-overlay-bar a svg {
+        width: 13px !important;
+        height: 13px !important;
+        flex-shrink: 0 !important;
+      }
+    }
+  </style>
+
+  <!-- JSON-LD Structured Data (ContactPage + FAQPage) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact Formwood & Schedule a Site Visit",
+    "url": "https://formwood-studio.example.com/pages/contact.html",
+    "mainEntity": {
+      "@type": "HomeAndConstructionBusiness",
+      "name": "Formwood – Custom Interior & Woodwork Studio",
+      "telephone": "+1-800-966-3672",
+      "email": "studio@formwoodcraft.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "420 Artisan Timber Avenue, Design District",
+        "addressLocality": "Austin",
+        "addressRegion": "TX",
+        "postalCode": "78701",
+        "addressCountry": "US"
+      }
+    }
+  }
+  </script>
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ========================================================================
+       HEADER & STICKY NAVBAR (Identical Across All Pages)
+       ======================================================================== -->
+  <header class="site-header" role="banner">
+    <div class="container navbar">
+      <a href="../index.html" class="brand-logo" aria-label="Formwood Custom Interior and Architectural Woodwork Home">
+        <span class="brand-logo-mark" data-icon="formwood-mark"></span>
+        <span class="brand-logo-text">
+          <span class="brand-name">FORMWOOD</span>
+          <span class="brand-tagline">STUDIO</span>
+        </span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <div class="nav-item">
+          <a href="../index.html" class="nav-link">Home 1</a>
+        </div>
+        <div class="nav-item">
+          <a href="home-2.html" class="nav-link">Home 2</a>
+        </div>
+        <div class="nav-item">
+          <a href="about.html" class="nav-link">About</a>
+        </div>
+        <div class="nav-item has-dropdown">
+          <a href="services.html" class="nav-link" aria-haspopup="true" aria-expanded="false">
+            <span>Services</span>
+            <span data-icon="chevron-down"></span>
+          </a>
+          <div class="dropdown-menu" role="menu" aria-label="Woodwork Services Submenu">
+            <a href="services.html#custom-wardrobes" class="dropdown-link" role="menuitem">
+              <span>Wardrobes</span>
+            </a>
+            <a href="services.html#tv-units" class="dropdown-link" role="menuitem">
+              <span>TV Units</span>
+            </a>
+            <a href="services.html#wooden-doors" class="dropdown-link" role="menuitem">
+              <span>Wooden Doors</span>
+            </a>
+            <a href="services.html#additional-woodwork" class="dropdown-link" role="menuitem">
+              <span>Kitchens</span>
+            </a>
+            <a href="services.html#additional-woodwork" class="dropdown-link" role="menuitem">
+              <span>Custom Furniture</span>
+            </a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a href="gallery.html" class="nav-link">Gallery</a>
+        </div>
+        <div class="nav-item">
+          <a href="contact.html" class="nav-link active" aria-current="page">Contact</a>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" id="theme-toggle" class="icon-btn header-theme-toggle theme-toggle" data-icon="moon"
+          aria-label="Switch to dark mode"></button>
+        <button type="button" id="rtl-toggle" class="icon-btn rtl-toggle header-rtl-toggle" aria-label="Switch to Right-to-Left layout"
+          aria-pressed="false">RTL</button>
+        <a href="home-2.html#collection" class="btn btn-pill-bronze nav-cta-desktop">
+          <span>Shop Collection</span>
+        </a>
+        <button type="button" id="mobile-menu-toggle" class="icon-btn mobile-menu-toggle" data-icon="menu"
+          aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer"></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-Over Drawer & Backdrop -->
+  <div id="mobile-drawer-backdrop" class="mobile-drawer-backdrop" aria-hidden="true"></div>
+  <div id="mobile-drawer" class="mobile-drawer" role="dialog" aria-label="Mobile Navigation">
+    <!-- Drawer Utility Toggles: Theme & RTL inside Hamburger Menu for Mobile & Tab -->
+    <div class="mobile-drawer-utilities">
+      <div class="drawer-toggles-group">
+        <button type="button" class="icon-btn theme-toggle drawer-theme-toggle" data-icon="moon" aria-label="Switch to dark mode"></button>
+        <button type="button" class="icon-btn rtl-toggle drawer-rtl-toggle" aria-label="Switch to Right-to-Left layout" aria-pressed="false">RTL</button>
+      </div>
+    </div>
+    <ul class="mobile-nav-list">
+      <li><a href="../index.html" class="mobile-nav-link"><span>Home 1</span></a></li>
+      <li><a href="home-2.html" class="mobile-nav-link"><span>Home 2</span></a></li>
+      <li><a href="about.html" class="mobile-nav-link"><span>About</span></a></li>
+      <li class="mobile-nav-item has-dropdown">
+        <button type="button" class="mobile-nav-link mobile-dropdown-toggle" aria-expanded="false" aria-controls="mobile-services-submenu">
+          <span>Services</span>
+          <span data-icon="chevron-down" class="dropdown-chevron"></span>
+        </button>
+        <div id="mobile-services-submenu" class="mobile-submenu">
+          <a href="services.html#custom-wardrobes"><span>Wardrobes</span></a>
+          <a href="services.html#tv-units"><span>TV Units</span></a>
+          <a href="services.html#wooden-doors"><span>Wooden Doors</span></a>
+          <a href="services.html#additional-woodwork"><span>Kitchens</span></a>
+          <a href="services.html#additional-woodwork"><span>Custom Furniture</span></a>
+        </div>
+      </li>
+      <li><a href="gallery.html" class="mobile-nav-link"><span>Gallery</span></a></li>
+      <li><a href="contact.html" class="mobile-nav-link active" aria-current="page"><span>Contact</span></a></li>
+    </ul>
+    <div class="mobile-drawer-footer">
+      <a href="home-2.html#collection" class="btn btn-pill-bronze">
+        <span>Shop Collection</span>
+      </a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- ======================================================================
+         SECTION 1: CONTACT HERO
+         ====================================================================== -->
+    <section class="page-hero" aria-label="Contact Hero">
+      <div class="page-hero-bg">
+        <picture>
+          <img src="../assets/images/contact/hero-contact.jpg"
+            alt="Formwood design consultation table with natural timber swatches and architectural plans" width="1600"
+            height="900" fetchpriority="high" />
+        </picture>
+      </div>
+      <div class="page-hero-overlay" aria-hidden="true"></div>
+      <div class="container page-hero-content">
+        <span class="eyebrow reveal">Complimentary Site Consultation</span>
+        <h1 class="reveal reveal-delay-1">Let's Talk About Your Next Woodwork Project.</h1>
+        <p class="reveal reveal-delay-2">
+          Invite our woodwork specialists to measure your space, bring physical timber and veneer samples, and craft a
+          transparent quotation tailored to your floor plan.
+        </p>
+        <div class="hero-cta-group reveal reveal-delay-3" style="margin-block-end: 0;">
+          <a href="#site-visit-booking" class="btn btn-primary">
+            <span data-icon="calendar"></span>
+            <span>Schedule a Site Visit</span>
+          </a>
+          <a href="tel:+18009663672" class="btn btn-outline-light">
+            <span data-icon="phone"></span>
+            <span>Call +1 (800) 966-3672</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 2: CONTACT INFO CARDS (Strictly Center-Aligned Tilt Cards)
+         ====================================================================== -->
+    <section class="section" id="contact-channels" aria-labelledby="channels-heading">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Direct Studio Access</span>
+          <h2 id="channels-heading">We're Just a Conversation Away.</h2>
+          <p class="section-subtitle">
+            Reach our consultation desk directly via phone, WhatsApp, email, or visit our timber experience library in
+            person.
+          </p>
+        </div>
+
+        <div class="cards-grid-3">
+          <!-- Phone -->
+          <article class="tilt-card reveal">
+            <div class="card-icon-badge" data-icon="phone"></div>
+            <h3>Call Our Studio</h3>
+            <p style="margin-block-end: 0.75rem;">Speak directly with a Senior Woodwork Engineer regarding timelines and
+              specifications.</p>
+            <a href="tel:+18009663672" class="link-arrow">
+              <span>+1 (800) 966-3672</span>
+              <span data-icon="arrow-up-right"></span>
+            </a>
+          </article>
+
+          <!-- WhatsApp -->
+          <article class="tilt-card reveal reveal-delay-1">
+            <div class="card-icon-badge" data-icon="message-circle"></div>
+            <h3>WhatsApp Desk</h3>
+            <p style="margin-block-end: 0.75rem;">Share room photos, floor plans, or reference inspiration for an
+              instant preliminary review.</p>
+            <a href="https://wa.me/18009663672" target="_blank" rel="noopener noreferrer" class="link-arrow">
+              <span>Chat on WhatsApp</span>
+              <span data-icon="arrow-up-right"></span>
+            </a>
+          </article>
+
+          <!-- Email -->
+          <article class="tilt-card reveal reveal-delay-2">
+            <div class="card-icon-badge" data-icon="mail"></div>
+            <h3>Email Specifications</h3>
+            <p style="margin-block-end: 0.75rem;">Send architectural CAD drawings, BOQs, or turnkey interior briefs to
+              our estimation team.</p>
+            <a href="mailto:studio@formwoodcraft.com" class="link-arrow">
+              <span>studio@formwoodcraft.com</span>
+              <span data-icon="arrow-up-right"></span>
+            </a>
+          </article>
+
+          <!-- Address -->
+          <article class="tilt-card reveal">
+            <div class="card-icon-badge" data-icon="map-pin"></div>
+            <h3>Experience Studio</h3>
+            <p>420 Artisan Timber Avenue, Design District, Austin, TX 78701</p>
+            <a href="#studio-location" class="link-arrow">
+              <span>View Studio &amp; Map</span>
+              <span data-icon="arrow-up-right"></span>
+            </a>
+          </article>
+
+          <!-- Working Hours -->
+          <article class="tilt-card reveal reveal-delay-1">
+            <div class="card-icon-badge" data-icon="clock"></div>
+            <h3>Working Hours</h3>
+            <p>Monday – Saturday: 9:00 AM – 7:00 PM<br />Sunday: By Private Appointment</p>
+            <a href="#site-visit-booking" class="link-arrow">
+              <span>Reserve Consultation</span>
+              <span data-icon="arrow-right"></span>
+            </a>
+          </article>
+
+          <!-- Booking Hook -->
+          <article class="tilt-card reveal reveal-delay-2">
+            <div class="card-icon-badge" data-icon="calendar"></div>
+            <h3>On-Site Measurement</h3>
+            <p>Complimentary laser measurement &amp; swatch presentation across the metro area.</p>
+            <a href="#site-visit-booking" class="link-arrow">
+              <span>Book Slot Below</span>
+              <span data-icon="arrow-right"></span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 3 & 4: SITE VISIT BOOKING FORM + PLANNING BENEFITS
+         ====================================================================== -->
+    <section class="section section-alt" id="site-visit-booking" aria-labelledby="booking-heading">
+      <div class="container">
+        <div class="contact-form-layout">
+          <!-- Left Column: Site Visit Form -->
+          <div class="form-card reveal">
+            <span class="eyebrow">Complimentary Consultation</span>
+            <h2 id="booking-heading" style="margin-block-end: 0.5rem;">Schedule Your Site Visit</h2>
+            <p style="color: var(--text-secondary); margin-block-end: var(--space-4); font-size: 0.95rem;">
+              Fill in your project details below. Fields marked with <span style="color: #B43E2B;">*</span> are
+              required.
+            </p>
+
+            <!-- TODO: Replace action URL with your live Formspree endpoint (e.g. https://formspree.io/f/your-id) or add data-netlify="true" -->
+            <form id="site-visit-form" action="https://formspree.io/f/formwood-site-visit-placeholder" method="POST"
+              enctype="multipart/form-data" novalidate>
+              <div class="form-grid">
+                <!-- Full Name -->
+                <div class="form-group">
+                  <label for="full-name" class="form-label">Full Name <span class="required">*</span></label>
+                  <input type="text" id="full-name" name="fullName" class="form-control"
+                    placeholder="e.g. Jonathan Vance" required autocomplete="name" />
+                  <span class="field-error" data-error-for="full-name">Please enter your full name.</span>
+                </div>
+
+                <!-- Phone -->
+                <div class="form-group">
+                  <label for="phone-number" class="form-label">Phone Number <span class="required">*</span></label>
+                  <input type="tel" id="phone-number" name="phone" class="form-control"
+                    placeholder="e.g. +1 (512) 555-0194" required autocomplete="tel" />
+                  <span class="field-error" data-error-for="phone-number">Please enter a valid phone number.</span>
+                </div>
+
+                <!-- Email -->
+                <div class="form-group">
+                  <label for="email-address" class="form-label">Email Address <span class="required">*</span></label>
+                  <input type="email" id="email-address" name="email" class="form-control"
+                    placeholder="e.g. jonathan@domain.com" required autocomplete="email" />
+                  <span class="field-error" data-error-for="email-address">Please enter a valid email address.</span>
+                </div>
+
+                <!-- Project Location / Address -->
+                <div class="form-group">
+                  <label for="project-location" class="form-label">Project Location / Address <span
+                      class="required">*</span></label>
+                  <input type="text" id="project-location" name="location" class="form-control"
+                    placeholder="Neighborhood, Street, or City" required />
+                  <span class="field-error" data-error-for="project-location">Please enter your project address or
+                    area.</span>
+                </div>
+
+                <!-- Type of Service -->
+                <div class="form-group">
+                  <label for="service-type" class="form-label">Type of Service <span class="required">*</span></label>
+                  <select id="service-type" name="serviceType" class="form-control" required>
+                    <option value="">Select primary woodwork service...</option>
+                    <option value="Wardrobe">Custom Wardrobe (Sliding / Walk-in / Hinged)</option>
+                    <option value="TV Unit">TV Unit &amp; Entertainment Wall</option>
+                    <option value="Wooden Doors">Custom Wooden Doors &amp; Frames</option>
+                    <option value="Modular Kitchen">Modular Wooden Kitchen</option>
+                    <option value="Complete Home Woodwork">Complete Home Woodwork (Turnkey)</option>
+                    <option value="Custom Furniture">Custom Furniture &amp; Bookshelves</option>
+                    <option value="Other">Wall Panelling / Other Millwork</option>
+                  </select>
+                  <span class="field-error" data-error-for="service-type">Please select a service type.</span>
+                </div>
+
+                <!-- Property Type -->
+                <div class="form-group">
+                  <label for="property-type" class="form-label">Property Type <span class="required">*</span></label>
+                  <select id="property-type" name="propertyType" class="form-control" required>
+                    <option value="">Select property type...</option>
+                    <option value="Apartment">Apartment / Penthouse</option>
+                    <option value="Independent House">Independent House</option>
+                    <option value="Villa">Luxury Villa</option>
+                    <option value="Office/Commercial">Office / Commercial Studio</option>
+                  </select>
+                  <span class="field-error" data-error-for="property-type">Please select your property type.</span>
+                </div>
+
+                <!-- Preferred Date -->
+                <div class="form-group">
+                  <label for="preferred-date" class="form-label">Preferred Site Visit Date <span
+                      class="required">*</span></label>
+                  <input type="date" id="preferred-date" name="preferredDate" class="form-control" required />
+                  <span class="field-error" data-error-for="preferred-date">Please choose a preferred date.</span>
+                </div>
+
+                <!-- Preferred Time -->
+                <div class="form-group">
+                  <label for="preferred-time" class="form-label">Preferred Time Slot <span
+                      class="required">*</span></label>
+                  <select id="preferred-time" name="preferredTime" class="form-control" required>
+                    <option value="">Select preferred time...</option>
+                    <option value="Morning (9:00 AM - 12:00 PM)">Morning (9:00 AM – 12:00 PM)</option>
+                    <option value="Afternoon (12:00 PM - 4:00 PM)">Afternoon (12:00 PM – 4:00 PM)</option>
+                    <option value="Evening (4:00 PM - 7:00 PM)">Evening (4:00 PM – 7:00 PM)</option>
+                  </select>
+                  <span class="field-error" data-error-for="preferred-time">Please select a preferred time slot.</span>
+                </div>
+
+                <!-- Budget (Optional) -->
+                <div class="form-group full-width">
+                  <label for="estimated-budget" class="form-label">Estimated Budget Range (Optional)</label>
+                  <select id="estimated-budget" name="budget" class="form-control">
+                    <option value="">Select approximate budget range (optional)...</option>
+                    <option value="$5,000 - $15,000">$5,000 – $15,000 (Single Room / Wardrobe / Door)</option>
+                    <option value="$15,000 - $35,000">$15,000 – $35,000 (Multi-Room / Modular Kitchen)</option>
+                    <option value="$35,000 - $75,000">$35,000 – $75,000 (Full Apartment Millwork)</option>
+                    <option value="$75,000+">$75,000+ (Turnkey Villa / Penthouse Woodwork)</option>
+                  </select>
+                </div>
+
+                <!-- Requirements Textarea -->
+                <div class="form-group full-width">
+                  <label for="project-requirements" class="form-label">Project Requirements &amp; Dimensions</label>
+                  <textarea id="project-requirements" name="requirements" class="form-control"
+                    placeholder="Tell us about the rooms, approximate wall sizes, preferred timber tone (Walnut, Teak, Oak), or timeline..."></textarea>
+                </div>
+
+                <!-- Upload Reference Images (Optional with Preview) -->
+                <div class="form-group full-width">
+                  <label for="reference-upload" class="form-label">Upload Floor Plan or Reference Images
+                    (Optional)</label>
+                  <div id="upload-dropzone" class="upload-dropzone" tabindex="0" role="button"
+                    aria-label="Click to upload reference images">
+                    <span data-icon="upload"
+                      style="display: inline-block; margin-block-end: 0.35rem; color: var(--color-bronze);"></span>
+                    <p style="font-size: 0.9rem; font-weight: 600; margin-block-end: 0.2rem;">Click to attach room
+                      photos or inspiration snapshots</p>
+                    <span style="font-size: 0.8rem; color: var(--text-secondary);">Supports JPG, PNG, WebP (up to 4
+                      images previewed instantly)</span>
+                  </div>
+                  <input type="file" id="reference-upload" name="referenceImages" accept="image/*" multiple
+                    class="sr-only" />
+                  <div id="upload-preview-list" class="upload-preview-list" aria-live="polite"></div>
+                </div>
+              </div>
+
+              <div class="form-submit-wrap" style="margin-block-start: var(--space-4);">
+                <button type="submit" class="btn btn-primary" style="width: 100%;">
+                  <span data-icon="calendar"></span>
+                  <span>Request My Site Visit</span>
+                </button>
+              </div>
+
+              <div id="form-status-banner" class="form-status-banner" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <!-- Right Column: Section 4 — "A Better Project Starts with the Right Planning." -->
+          <div class="contact-planning-panel reveal reveal-delay-1">
+            <div class="media-frame"
+              style="aspect-ratio: 16 / 9; margin-block-end: var(--space-4); border-radius: var(--radius-md); overflow: hidden;">
+              <picture>
+                <img src="../assets/images/contact/planning-measurement.jpg"
+                  alt="On-site laser measurement and material consultation with Formwood specialists" width="1000"
+                  height="800" loading="lazy" />
+              </picture>
+            </div>
+
+            <span class="eyebrow">Why On-Site Consultation Matters</span>
+            <h2 style="font-size: 1.85rem; margin-block-end: var(--space-2);">A Better Project Starts with the Right
+              Planning.</h2>
+            <p
+              style="color: var(--text-secondary); margin-block-end: var(--space-4); font-size: 0.95rem; line-height: 1.6;">
+              During your complimentary 45-minute site visit, our Senior Woodwork Consultant evaluates five critical
+              pillars so your project runs without surprises:
+            </p>
+
+            <div class="highlight-stack">
+              <div class="highlight-item">
+                <div class="highlight-icon" data-icon="home"></div>
+                <div>
+                  <h3>1. Understand Your Space</h3>
+                  <p>We assess natural daylight direction, door swing clearances, ceiling beams, and circulation paths.
+                  </p>
+                </div>
+              </div>
+
+              <div class="highlight-item">
+                <div class="highlight-icon" data-icon="ruler"></div>
+                <div>
+                  <h3>2. Accurate Measurements</h3>
+                  <p>Digital laser surveying records exact wall-to-wall dimensions, electrical switchboards, and
+                    plumbing points.</p>
+                </div>
+              </div>
+
+              <div class="highlight-item">
+                <div class="highlight-icon" data-icon="compass"></div>
+                <div>
+                  <h3>3. Personalized Design Suggestions</h3>
+                  <p>Practical advice on sliding vs. hinged shutters, loft depths, and hidden storage compartments.</p>
+                </div>
+              </div>
+
+              <div class="highlight-item">
+                <div class="highlight-icon" data-icon="layers"></div>
+                <div>
+                  <h3>4. Material &amp; Finish Guidance</h3>
+                  <p>Compare real walnut, teak, oak veneer, and laminate samples under your room's actual lighting.</p>
+                </div>
+              </div>
+
+              <div class="highlight-item">
+                <div class="highlight-icon" data-icon="shield-check"></div>
+                <div>
+                  <h3>5. Better Project Estimation</h3>
+                  <p>Receive a transparent, line-by-line quotation with zero hidden hardware or installation charges.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Social Media Card with Original Brand Icons - Centered in Section -->
+        <div class="contact-social-card-wrapper reveal reveal-delay-2">
+          <div class="contact-social-card" aria-labelledby="social-card-heading">
+            <div class="contact-social-card-header centered">
+              <span class="eyebrow">Connect &amp; Follow</span>
+              <h3 id="social-card-heading">Follow Our Joinery Atelier</h3>
+              <p>Watch timber crafting videos, client home walkthroughs, and design inspiration on our official
+                channels:</p>
+            </div>
+
+            <div class="original-social-grid" role="list">
+              <!-- Instagram -->
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
+                class="original-social-btn instagram" aria-label="Follow Formwood on Instagram" role="listitem">
+                <svg class="original-social-icon" viewBox="0 0 32 32" width="26" height="26"
+                  xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <defs>
+                    <radialGradient id="ig-grad-card" cx="0.2" cy="1" r="1">
+                      <stop offset="0%" stop-color="#FFD600" />
+                      <stop offset="35%" stop-color="#FF0100" />
+                      <stop offset="65%" stop-color="#D800B9" />
+                      <stop offset="100%" stop-color="#5500FF" />
+                    </radialGradient>
+                  </defs>
+                  <rect width="32" height="32" rx="8" fill="url(#ig-grad-card)" />
+                  <rect x="7" y="7" width="18" height="18" rx="5" fill="none" stroke="#FFFFFF" stroke-width="2" />
+                  <circle cx="16" cy="16" r="4.2" fill="none" stroke="#FFFFFF" stroke-width="2" />
+                  <circle cx="21.5" cy="10.5" r="1.2" fill="#FFFFFF" />
+                </svg>
+                <span>Instagram</span>
+              </a>
+
+              <!-- WhatsApp -->
+              <a href="https://wa.me/18009663672" target="_blank" rel="noopener noreferrer"
+                class="original-social-btn whatsapp" aria-label="Chat with Formwood on WhatsApp" role="listitem">
+                <svg class="original-social-icon" viewBox="0 0 32 32" width="26" height="26"
+                  xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <circle cx="16" cy="16" r="16" fill="#25D366" />
+                  <path fill="#FFFFFF"
+                    d="M16 6.5C10.8 6.5 6.5 10.8 6.5 16c0 1.8.5 3.5 1.5 5L6.5 25.5l4.7-1.5c1.4.9 3.1 1.5 4.8 1.5 5.2 0 9.5-4.3 9.5-9.5s-4.3-9.5-9.5-9.5zm5.5 13.4c-.2.6-1.3 1.2-1.8 1.3-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.6-.6-2.8-1.2-4.6-4.1-4.7-4.3-.1-.2-1.2-1.6-1.2-3.1s.8-2.2 1.1-2.5c.3-.3.7-.4 1-.4.1 0 .2 0 .3.01.3 0 .4.02.6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.2.3-.3.4-.1.1-.2.3-.3.4-.1.1-.2.3-.1.5.2.4.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.3.1.5.1.7-.1.2-.2.8-1 1-1.3.2-.3.4-.3.7-.2.3.1 1.9.9 2.2 1.1.3.2.5.3.6.4 0 .3-.1 1.2-.3 1.8z" />
+                </svg>
+                <span>WhatsApp</span>
+              </a>
+
+              <!-- Facebook -->
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer"
+                class="original-social-btn facebook" aria-label="Visit Formwood on Facebook" role="listitem">
+                <svg class="original-social-icon" viewBox="0 0 32 32" width="26" height="26"
+                  xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <circle cx="16" cy="16" r="16" fill="#1877F2" />
+                  <path fill="#FFFFFF"
+                    d="M17.8 26v-9.2h3.1l.5-3.6h-3.6v-2.3c0-1 .3-1.8 1.8-1.8h1.9V5.9c-.3 0-1.5-.1-2.8-.1-2.8 0-4.7 1.7-4.7 4.8v2.6h-3.1v3.6h3.1V26h3.8z" />
+                </svg>
+                <span>Facebook</span>
+              </a>
+
+              <!-- YouTube -->
+              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer"
+                class="original-social-btn youtube" aria-label="Subscribe to Formwood on YouTube" role="listitem">
+                <svg class="original-social-icon" viewBox="0 0 32 32" width="26" height="26"
+                  xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="32" height="32" rx="8" fill="#FF0000" />
+                  <path fill="#FFFFFF"
+                    d="M24.8 10.5c-.3-1.1-1.2-1.9-2.3-2.2C20.5 7.8 16 7.8 16 7.8s-4.5 0-6.5.5c-1.1.3-2 1.1-2.3 2.2C6.7 12.5 6.7 16 6.7 16s0 3.5.5 5.5c.3 1.1 1.2 1.9 2.3 2.2 2 .5 6.5.5 6.5.5s4.5 0 6.5-.5c1.1-.3 2-1.1 2.3-2.2.5-2 .5-5.5.5-5.5s0-3.5-.5-5.5zM14.1 19.3v-6.6l5.8 3.3-5.8 3.3z" />
+                </svg>
+                <span>YouTube</span>
+              </a>
+
+              <!-- Pinterest -->
+              <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer"
+                class="original-social-btn pinterest" aria-label="Explore Formwood on Pinterest" role="listitem">
+                <svg class="original-social-icon" viewBox="0 0 32 32" width="26" height="26"
+                  xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <circle cx="16" cy="16" r="16" fill="#E60023" />
+                  <path fill="#FFFFFF"
+                    d="M16 6.5C10.8 6.5 7 10.1 7 14.8c0 3.1 1.8 5.6 4.3 6.6.3.1.5 0 .6-.4.1-.3.3-1.1.4-1.4.1-.2 0-.4-.2-.6-.7-.8-1.1-2-1.1-3.6 0-3.6 2.7-6.9 7-6.9 3.8 0 5.9 2.3 5.9 5.5 0 4.1-1.8 7.5-4.5 7.5-1.5 0-2.6-1.2-2.2-2.7.4-1.8 1.2-3.7 1.2-5 0-1.2-.6-2.1-1.9-2.1-1.5 0-2.7 1.6-2.7 3.7 0 1.3.5 2.3.5 2.3s-1.6 6.9-1.9 8.2c-.6 2.4-.1 5.3 0 5.6.1.1.2.1.3 0 .2-.2 2.6-3.3 3.4-6.3.2-.9 1.3-4.9 1.3-4.9.5.9 1.9 1.7 3.3 1.7 4.4 0 7.4-4 7.4-9.4 0-4.8-4.1-8.5-9.7-8.5z" />
+                </svg>
+                <span>Pinterest</span>
+              </a>
+
+              <!-- LinkedIn -->
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"
+                class="original-social-btn linkedin" aria-label="Connect with Formwood on LinkedIn" role="listitem">
+                <svg class="original-social-icon" viewBox="0 0 32 32" width="26" height="26"
+                  xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="32" height="32" rx="8" fill="#0A66C2" />
+                  <path fill="#FFFFFF"
+                    d="M10.8 12.8h3v9.6h-3v-9.6zm1.5-4.8c1 0 1.8.8 1.8 1.8s-.8 1.8-1.8 1.8-1.8-.8-1.8-1.8.8-1.8 1.8-1.8zm5 4.8h2.9v1.3h0c.4-.8 1.5-1.6 3-1.6 3.2 0 3.8 2.1 3.8 4.9v5h-3v-4.4c0-1.1 0-2.4-1.5-2.4-1.5 0-1.7 1.2-1.7 2.3v4.5h-3.5v-9.6z" />
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 5: STUDIO LOCATION & GOOGLE MAPS PLACEHOLDER
+         ====================================================================== -->
+    <section class="section" id="studio-location" aria-labelledby="location-heading">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Visit Our Atelier &amp; Showroom</span>
+          <h2 id="location-heading">Formwood Experience Center &amp; Timber Library.</h2>
+          <p class="section-subtitle">
+            Located in the heart of the Design District—featuring full-scale walk-in wardrobe mockups, modular kitchen
+            islands, and over 180 timber and veneer panels.
+          </p>
+        </div>
+
+        <div class="intro-split reveal">
+          <div class="media-frame">
+            <picture>
+              <img src="../assets/images/contact/studio-showroom.jpg"
+                alt="The Formwood Experience Studio and Material Library showcase" width="1000" height="750"
+                loading="lazy" />
+            </picture>
+          </div>
+
+          <div class="studio-details-card">
+            <div>
+              <span class="eyebrow">Interactive Map &amp; Landmarks</span>
+              <h3 style="margin-block-end: 0.5rem; font-size: 1.25rem;">420 Artisan Timber Avenue, Design District,
+                Austin, TX 78701</h3>
+              <p
+                style="color: var(--text-secondary); font-size: 0.9rem; margin-block-end: var(--space-2); line-height: 1.55;">
+                <strong>Landmark:</strong> Opposite the Architectural Heritage Gallery, 200 meters west of Congress
+                Bridge Plaza. Client valet parking &amp; EV charging available at the rear courtyard entrance.
+              </p>
+            </div>
+
+            <!-- Live Interactive Google Map Embed Frame -->
+            <div class="studio-map-wrapper">
+              <iframe class="studio-map-iframe"
+                src="https://maps.google.com/maps?q=420+Artisan+Timber+Avenue+Austin+TX+78701&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Formwood Studio &amp; Joinery Workshop on Google Maps">
+              </iframe>
+              <div class="studio-map-overlay-bar">
+                <span class="map-pin-label">
+                  <span data-icon="map-pin"></span>
+                  <span>Formwood Studio &amp; Joinery Workshop</span>
+                </span>
+                <a href="https://maps.google.com/?q=420+Artisan+Timber+Avenue+Austin+TX+78701" target="_blank"
+                  rel="noopener noreferrer">
+                  <span>Open in Google Maps</span>
+                  <span data-icon="arrow-up-right"></span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 6: FAQ ACCORDION (7 Questions)
+         ====================================================================== -->
+    <section class="section section-secondary" id="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Common Questions</span>
+          <h2 id="faq-heading">Frequently Asked Questions.</h2>
+          <p class="section-subtitle">
+            Everything you need to know about our site visits, custom design process, material warranties, and project
+            timelines.
+          </p>
+        </div>
+
+        <div class="faq-accordion reveal">
+          <!-- Q1 -->
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-ans-1" id="faq-btn-1">
+              <span>1. Do you offer free site visits and measurements?</span>
+              <span data-icon="chevron-down"></span>
+            </button>
+            <div id="faq-ans-1" class="faq-content" role="region" aria-labelledby="faq-btn-1">
+              <p>
+                Yes. Our initial on-site consultation, laser room measurement, and timber/veneer swatch presentation are
+                completely complimentary within our metropolitan service area.
+              </p>
+            </div>
+          </div>
+
+          <!-- Q2 -->
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-2" id="faq-btn-2">
+              <span>2. Can you create fully custom wardrobe designs for awkward niches or sloped ceilings?</span>
+              <span data-icon="chevron-down"></span>
+            </button>
+            <div id="faq-ans-2" class="faq-content" role="region" aria-labelledby="faq-btn-2" hidden>
+              <p>
+                Absolutely. Every Formwood wardrobe is built from scratch to the exact millimeter of your room. We
+                regularly build floor-to-ceiling wardrobes around structural columns, L-shaped corners, and sloped attic
+                ceilings, with internal hanging rails and drawer heights tailored to your wardrobe inventory.
+              </p>
+            </div>
+          </div>
+
+          <!-- Q3 -->
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-3" id="faq-btn-3">
+              <span>3. Do you handle complete home woodwork under one turnkey contract?</span>
+              <span data-icon="chevron-down"></span>
+            </button>
+            <div id="faq-ans-3" class="faq-content" role="region" aria-labelledby="faq-btn-3" hidden>
+              <p>
+                Yes. Over 65% of our commissions are turnkey residential packages covering wardrobes, modular kitchens,
+                TV units, wooden doors, wall panelling, beds, and study furniture—ensuring cohesive wood grain matching
+                and a single point of accountability.
+              </p>
+            </div>
+          </div>
+
+          <!-- Q4 -->
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-4" id="faq-btn-4">
+              <span>4. Can I choose my own materials, wood species, veneers, and hardware finishes?</span>
+              <span data-icon="chevron-down"></span>
+            </button>
+            <div id="faq-ans-4" class="faq-content" role="region" aria-labelledby="faq-btn-4" hidden>
+              <p>
+                Yes. You have full freedom to select from our library of IS:710 BWR marine plywood, solid Burma Teak,
+                American Black Walnut, European White Oak, natural veneers, anti-fingerprint laminates, Italian PU
+                lacquer sheens, and Blum/Hettich soft-close hardware.
+              </p>
+            </div>
+          </div>
+
+          <!-- Q5 -->
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-5" id="faq-btn-5">
+              <span>5. What is the typical project duration from design sign-off to handover?</span>
+              <span data-icon="chevron-down"></span>
+            </button>
+            <div id="faq-ans-5" class="faq-content" role="region" aria-labelledby="faq-btn-5" hidden>
+              <p>
+                Individual custom units (such as a wardrobe, TV wall, or entrance door) take 2 to 3 weeks for studio
+                fabrication and 2 to 3 days for on-site installation. Complete home woodwork typically takes 5 to 7
+                weeks from 3D shop drawing approval to final handover.
+              </p>
+            </div>
+          </div>
+
+          <!-- Q6 -->
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-6" id="faq-btn-6">
+              <span>6. Are installation services handled by your own carpenters?</span>
+              <span data-icon="chevron-down"></span>
+            </button>
+            <div id="faq-ans-6" class="faq-content" role="region" aria-labelledby="faq-btn-6" hidden>
+              <p>
+                Yes. We never outsource installation to third-party day laborers. Every project is installed by
+                Formwood's salaried in-house installation team using dust-extraction equipment and protective floor
+                coverings.
+              </p>
+            </div>
+          </div>
+
+          <!-- Q7 -->
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-7" id="faq-btn-7">
+              <span>7. Will I receive a detailed estimated cost before starting the project?</span>
+              <span data-icon="chevron-down"></span>
+            </button>
+            <div id="faq-ans-7" class="faq-content" role="region" aria-labelledby="faq-btn-7" hidden>
+              <p>
+                Yes. Following the site measurement, we provide a comprehensive itemized quotation breaking down
+                dimensions, core material grade, exterior finish, hardware specifications, and installation timelines
+                before you commit a deposit.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       FOOTER (5 Columns + Bottom Bar, Identical Across All Pages)
+       ======================================================================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="../index.html" class="brand-logo" style="margin-block-end: 1rem;" aria-label="Formwood Home">
+            <span class="brand-logo-mark" data-icon="formwood-mark"></span>
+            <span class="brand-logo-text">
+              <span class="brand-name">FORMWOOD</span>
+              <span class="brand-tagline">STUDIO</span>
+            </span>
+          </a>
+          <p>
+            Bespoke interior carpentry and architectural woodwork studio crafting heirloom wardrobes, kitchens, doors,
+            and living spaces.
+          </p>
+          <form class="newsletter-mini-form" aria-label="Subscribe to Formwood Design Notes">
+            <label for="footer-email-cnt" class="sr-only">Email address</label>
+            <input type="email" id="footer-email-cnt" placeholder="Your email for timber notes..." required />
+            <button type="submit" class="btn btn-primary"
+              style="min-height: 42px; padding: 0.5rem 1rem;">Subscribe</button>
+            <span class="newsletter-feedback" aria-live="polite" style="font-size: 0.8rem;"></span>
+          </form>
+        </div>
+
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home 1</a></li>
+            <li><a href="home-2.html">Home 2</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Our Services</h3>
+          <ul class="footer-links">
+            <li><a href="services.html#custom-wardrobes">Custom Wardrobes</a></li>
+            <li><a href="services.html#tv-units">TV Units</a></li>
+            <li><a href="services.html#wooden-doors">Wooden Doors</a></li>
+            <li><a href="services.html#additional-woodwork">Modular Kitchens</a></li>
+            <li><a href="services.html#additional-woodwork">Wall Panelling</a></li>
+            <li><a href="services.html#additional-woodwork">Custom Furniture</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <span data-icon="phone"></span>
+              <a href="tel:+18009663672">+1 (800) 966-3672</a>
+            </li>
+            <li class="footer-contact-item">
+              <span data-icon="mail"></span>
+              <a href="mailto:studio@formwoodcraft.com">studio@formwoodcraft.com</a>
+            </li>
+            <li class="footer-contact-item">
+              <span data-icon="map-pin"></span>
+              <span>420 Artisan Timber Ave, Design District, Austin, TX 78701</span>
+            </li>
+            <li class="footer-contact-item">
+              <span data-icon="clock"></span>
+              <span>Mon – Sat: 9:00 AM – 7:00 PM</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Follow Our Craft</h3>
+          <p style="font-size: 0.9rem; margin-block-end: 1rem;">
+            Behind-the-scenes joinery, timber selection, and completed home tours.
+          </p>
+          <div class="social-links">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link"
+              aria-label="Formwood on Instagram" data-icon="instagram"></a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-link"
+              aria-label="Formwood on Facebook" data-icon="facebook"></a>
+            <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" class="social-link"
+              aria-label="Formwood on Pinterest" data-icon="pinterest"></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-link"
+              aria-label="Formwood on YouTube" data-icon="youtube"></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Formwood. All Rights Reserved.</p>
+        <div class="footer-legal-links">
+          <button type="button" data-policy-trigger="privacy">Privacy Policy</button>
+          <button type="button" data-policy-trigger="terms">Terms &amp; Conditions</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Accessible Legal Policy Modal -->
+  <div id="policy-modal" class="policy-modal" role="dialog" aria-modal="true" aria-hidden="true"
+    aria-labelledby="policy-modal-title">
+    <div class="policy-dialog">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-block-end: 1rem;">
+        <h2 id="policy-modal-title" style="font-size: 1.6rem;">Privacy Policy</h2>
+        <button type="button" class="icon-btn" data-policy-close data-icon="x" aria-label="Close dialog"
+          style="color: var(--text-primary); border-color: var(--border-subtle);"></button>
+      </div>
+      <div id="policy-modal-body"></div>
+    </div>
+  </div>
+
+  <script defer src="../assets/js/main.js?v=4"></script>
+  <!-- Scroll to Top Button -->
+  <button type="button" id="scroll-to-top" class="scroll-to-top" aria-label="Scroll to top of page"
+    title="Scroll to top">
+    <span data-icon="arrow-up"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+        fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m5 12 7-7 7 7" />
+        <path d="M12 19V5" />
+      </svg></span>
+  </button>
+
+</body>
+
+</html>
